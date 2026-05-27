@@ -20,23 +20,28 @@ from rich.console import Console
 from rich.table import Table
 from rich.tree import Tree
 
+def _make_console(file) -> Console:
+    """非 TTY 時は装飾 OFF + 折り返し無効 (機械可読パイプ / CI で確実に grep できる)。"""
+    is_tty = file.isatty()
+    return Console(
+        file=file,
+        force_terminal=is_tty,
+        no_color=not is_tty,
+        highlight=False,
+        # 非 TTY 時は実質無限幅にして rich の自動折り返しを抑制
+        # (file:<path> のような token が改行で割れて grep を壊さないように)
+        width=None if is_tty else 10_000,
+        soft_wrap=not is_tty,
+    )
+
+
 def stdout_console() -> Console:
     """毎回 ``sys.stdout`` から新規に生成 (CliRunner で stream が差し替わるため)。"""
-    return Console(
-        file=sys.stdout,
-        force_terminal=None,
-        no_color=not sys.stdout.isatty(),
-        highlight=False,
-    )
+    return _make_console(sys.stdout)
 
 
 def stderr_console() -> Console:
-    return Console(
-        file=sys.stderr,
-        force_terminal=None,
-        no_color=not sys.stderr.isatty(),
-        highlight=False,
-    )
+    return _make_console(sys.stderr)
 
 
 def _to_jsonable(obj: Any) -> Any:
