@@ -1,0 +1,3408 @@
+{
+  "code": 200,
+  "msg": null,
+  "result": {
+    "totalCount": 143023,
+    "Category": [
+      {
+        "id": "1382",
+        "name": "AC DC Configurable Power Supply Modules"
+      },
+      {
+        "id": "1375",
+        "name": "AC DC Converters"
+      },
+      {
+        "id": "1003",
+        "name": "AC DC Converters, Offline Switchers"
+      },
+      {
+        "id": "1249",
+        "name": "Accelerometers"
+      },
+      {
+        "id": "630",
+        "name": "Accessories"
+      },
+      {
+        "id": "1403",
+        "name": "Accessories - Caps"
+      },
+      {
+        "id": "930",
+        "name": "ADCs/DACs - Special Purpose"
+      },
+      {
+        "id": "51",
+        "name": "Alarms, Buzzers, and Sirens"
+      },
+      {
+        "id": "1139",
+        "name": "Aluminum - Polymer Capacitors"
+      },
+      {
+        "id": "1140",
+        "name": "Aluminum Electrolytic Capacitors"
+      },
+      {
+        "id": "1256",
+        "name": "Ambient Light, IR, UV Sensors"
+      },
+      {
+        "id": "1271",
+        "name": "Analog and Digital Output"
+      },
+      {
+        "id": "931",
+        "name": "Analog Front End (AFE)"
+      },
+      {
+        "id": "967",
+        "name": "Analog Multipliers, Dividers"
+      },
+      {
+        "id": "946",
+        "name": "Analog Switches - Special Purpose"
+      },
+      {
+        "id": "947",
+        "name": "Analog Switches, Multiplexers, Demultiplexers"
+      },
+      {
+        "id": "932",
+        "name": "Analog to Digital Converters (ADC)"
+      },
+      {
+        "id": "1270",
+        "name": "Angle, Linear Position Measuring"
+      },
+      {
+        "id": "923",
+        "name": "Application Specific Clock/Timing"
+      },
+      {
+        "id": "936",
+        "name": "Application Specific Microcontrollers"
+      },
+      {
+        "id": "788",
+        "name": "Arrays, Edge Type, Mezzanine (Board to Board)"
+      },
+      {
+        "id": "539",
+        "name": "Attenuators"
+      },
+      {
+        "id": "1415",
+        "name": "Audio Amplifiers"
+      },
+      {
+        "id": "718",
+        "name": "Audio Connectors"
+      },
+      {
+        "id": "255",
+        "name": "Audio Special Purpose"
+      },
+      {
+        "id": "686",
+        "name": "Audio Transformers"
+      },
+      {
+        "id": "531",
+        "name": "Automotive Relays"
+      },
+      {
+        "id": "709",
+        "name": "Backplane Connector Contacts"
+      },
+      {
+        "id": "710",
+        "name": "Backplane Connector Housings"
+      },
+      {
+        "id": "731",
+        "name": "Backshells and Cable Clamps"
+      },
+      {
+        "id": "540",
+        "name": "Balun"
+      },
+      {
+        "id": "695",
+        "name": "Barrel Power Cables"
+      },
+      {
+        "id": "806",
+        "name": "Barrier Blocks"
+      },
+      {
+        "id": "1004",
+        "name": "Battery Chargers ICs"
+      },
+      {
+        "id": "1005",
+        "name": "Battery Management"
+      },
+      {
+        "id": "61",
+        "name": "Battery Product Accessories"
+      },
+      {
+        "id": "1422",
+        "name": "Bipolar RF Transistors"
+      },
+      {
+        "id": "1423",
+        "name": "Bipolar Transistor Arrays"
+      },
+      {
+        "id": "1424",
+        "name": "Bipolar Transistor Arrays, Pre-Biased"
+      },
+      {
+        "id": "722",
+        "name": "Blade Type Power Connector Accessories"
+      },
+      {
+        "id": "723",
+        "name": "Blade Type Power Connector Assemblies"
+      },
+      {
+        "id": "724",
+        "name": "Blade Type Power Connector Contacts"
+      },
+      {
+        "id": "725",
+        "name": "Blade Type Power Connector Housings"
+      },
+      {
+        "id": "789",
+        "name": "Board In, Direct Wire to Board"
+      },
+      {
+        "id": "790",
+        "name": "Board Spacers, Stackers (Board to Board)"
+      },
+      {
+        "id": "218",
+        "name": "Board Spacers, Standoffs"
+      },
+      {
+        "id": "856",
+        "name": "Bridge Rectifiers"
+      },
+      {
+        "id": "970",
+        "name": "Buffers, Drivers, Receivers, Transceivers"
+      },
+      {
+        "id": "94",
+        "name": "Cable and Cord Grips"
+      },
+      {
+        "id": "1141",
+        "name": "Capacitor Networks, Arrays"
+      },
+      {
+        "id": "745",
+        "name": "Centronics Connectors"
+      },
+      {
+        "id": "1142",
+        "name": "Ceramic Capacitors"
+      },
+      {
+        "id": "1164",
+        "name": "Ceramic Filters"
+      },
+      {
+        "id": "1198",
+        "name": "Chassis Mount Resistors"
+      },
+      {
+        "id": "1199",
+        "name": "Chip Resistor - Surface Mount"
+      },
+      {
+        "id": "386",
+        "name": "Circuit Board Indicators, Arrays, Light Bars, Bar Graphs"
+      },
+      {
+        "id": "1406",
+        "name": "Circuit Protection Accessories"
+      },
+      {
+        "id": "64",
+        "name": "Circular Cable Assemblies"
+      },
+      {
+        "id": "732",
+        "name": "Circular Connector Accessories"
+      },
+      {
+        "id": "734",
+        "name": "Circular Connector Assemblies"
+      },
+      {
+        "id": "735",
+        "name": "Circular Connector Contacts"
+      },
+      {
+        "id": "736",
+        "name": "Circular Connector Housings"
+      },
+      {
+        "id": "924",
+        "name": "Clock Buffers, Drivers"
+      },
+      {
+        "id": "925",
+        "name": "Clock Generators, PLLs, Frequency Synthesizers"
+      },
+      {
+        "id": "65",
+        "name": "Coaxial Cables (RF) Assemblies"
+      },
+      {
+        "id": "737",
+        "name": "Coaxial Connector (RF) Accessories"
+      },
+      {
+        "id": "738",
+        "name": "Coaxial Connector (RF) Adapters"
+      },
+      {
+        "id": "739",
+        "name": "Coaxial Connector (RF) Assemblies"
+      },
+      {
+        "id": "740",
+        "name": "Coaxial Connector (RF) Contacts"
+      },
+      {
+        "id": "948",
+        "name": "CODECS"
+      },
+      {
+        "id": "1165",
+        "name": "Common Mode Chokes"
+      },
+      {
+        "id": "990",
+        "name": "Configuration PROMs for FPGAs"
+      },
+      {
+        "id": "530",
+        "name": "Contactors (Electromechanical)"
+      },
+      {
+        "id": "742",
+        "name": "Contacts, Spring Loaded (Pogo Pins), and Pressure"
+      },
+      {
+        "id": "972",
+        "name": "Counters, Dividers"
+      },
+      {
+        "id": "937",
+        "name": "CPLDs (Complex Programmable Logic Devices)"
+      },
+      {
+        "id": "1155",
+        "name": "Crystals"
+      },
+      {
+        "id": "184",
+        "name": "Current Regulation - Diodes, Transistors"
+      },
+      {
+        "id": "1006",
+        "name": "Current Regulation/Management"
+      },
+      {
+        "id": "1336",
+        "name": "Current Sense Resistors"
+      },
+      {
+        "id": "600",
+        "name": "Current Sensors"
+      },
+      {
+        "id": "687",
+        "name": "Current Transformers"
+      },
+      {
+        "id": "67",
+        "name": "D-Sub Cables Assemblies"
+      },
+      {
+        "id": "746",
+        "name": "D-Sub Connector"
+      },
+      {
+        "id": "747",
+        "name": "D-Sub, D-Shaped Connector Accessories"
+      },
+      {
+        "id": "749",
+        "name": "D-Sub, D-Shaped Connector Backshells, Hoods"
+      },
+      {
+        "id": "750",
+        "name": "D-Sub, D-Shaped Connector Contacts"
+      },
+      {
+        "id": "751",
+        "name": "D-Sub, D-Shaped Connector Housings"
+      },
+      {
+        "id": "752",
+        "name": "D-Sub, D-Shaped Connector Jackscrews"
+      },
+      {
+        "id": "1378",
+        "name": "DC DC Converters"
+      },
+      {
+        "id": "1007",
+        "name": "DC DC Switching Controllers"
+      },
+      {
+        "id": "863",
+        "name": "DIACs, SIDACs"
+      },
+      {
+        "id": "265",
+        "name": "Digital Isolators"
+      },
+      {
+        "id": "933",
+        "name": "Digital Potentiometers"
+      },
+      {
+        "id": "934",
+        "name": "Digital to Analog Converters (DAC)"
+      },
+      {
+        "id": "711",
+        "name": "DIN 41612"
+      },
+      {
+        "id": "1429",
+        "name": "Diode Arrays"
+      },
+      {
+        "id": "633",
+        "name": "DIP Switches/SIP Switches"
+      },
+      {
+        "id": "950",
+        "name": "Direct Digital Synthesis (DDS)"
+      },
+      {
+        "id": "1008",
+        "name": "Display Drivers"
+      },
+      {
+        "id": "1258",
+        "name": "Distance Measuring"
+      },
+      {
+        "id": "951",
+        "name": "Drivers, Receivers, Transceivers"
+      },
+      {
+        "id": "938",
+        "name": "DSP (Digital Signal Processors)"
+      },
+      {
+        "id": "730",
+        "name": "Edgeboard Connectors"
+      },
+      {
+        "id": "1143",
+        "name": "Electric Double Layer Capacitors (EDLC), Supercapacitors"
+      },
+      {
+        "id": "848",
+        "name": "Embedded MCU, DSP Evaluation Boards"
+      },
+      {
+        "id": "1168",
+        "name": "EMI/RFI Filters (LC, RC Networks)"
+      },
+      {
+        "id": "601",
+        "name": "Encoders"
+      },
+      {
+        "id": "952",
+        "name": "Encoders, Decoders, Converters"
+      },
+      {
+        "id": "1009",
+        "name": "Energy Metering"
+      },
+      {
+        "id": "849",
+        "name": "Evaluation and Demonstration Boards and Kits"
+      },
+      {
+        "id": "850",
+        "name": "Expansion Boards, Daughter Cards"
+      },
+      {
+        "id": "232",
+        "name": "Fastener Assortment Kits"
+      },
+      {
+        "id": "1170",
+        "name": "Ferrite Beads and Chips"
+      },
+      {
+        "id": "1185",
+        "name": "Ferrite Cores"
+      },
+      {
+        "id": "1434",
+        "name": "FET, MOSFET Arrays"
+      },
+      {
+        "id": "755",
+        "name": "FFC, FPC (Flat Flexible) Connector Assemblies"
+      },
+      {
+        "id": "757",
+        "name": "FFC, FPC (Flat Flexible) Connector Housings"
+      },
+      {
+        "id": "393",
+        "name": "Fiber Optic Receivers"
+      },
+      {
+        "id": "395",
+        "name": "Fiber Optic Transceiver Modules"
+      },
+      {
+        "id": "1144",
+        "name": "Film Capacitors"
+      },
+      {
+        "id": "914",
+        "name": "Fittings, Couplings, and Distributors"
+      },
+      {
+        "id": "1181",
+        "name": "Fixed Inductors"
+      },
+      {
+        "id": "86",
+        "name": "Flat Flex Cables (FFC, FPC)"
+      },
+      {
+        "id": "70",
+        "name": "Flat Flex Jumpers, Cables (FFC, FPC) Assemblies"
+      },
+      {
+        "id": "87",
+        "name": "Flat Ribbon Cables"
+      },
+      {
+        "id": "974",
+        "name": "Flip Flops"
+      },
+      {
+        "id": "603",
+        "name": "Flow Sensors"
+      },
+      {
+        "id": "939",
+        "name": "FPGAs (Field Programmable Gate Array)"
+      },
+      {
+        "id": "791",
+        "name": "Free Hanging, Panel Mount"
+      },
+      {
+        "id": "1010",
+        "name": "Full Half-Bridge (H Bridge) Drivers"
+      },
+      {
+        "id": "123",
+        "name": "Fuseholders"
+      },
+      {
+        "id": "124",
+        "name": "Fuses"
+      },
+      {
+        "id": "125",
+        "name": "Gas Discharge Tube Arresters (GDT)"
+      },
+      {
+        "id": "1444",
+        "name": "Gas Sensor"
+      },
+      {
+        "id": "1011",
+        "name": "Gate Drivers"
+      },
+      {
+        "id": "975",
+        "name": "Gates and Inverters"
+      },
+      {
+        "id": "976",
+        "name": "Gates and Inverters - Multi-Function, Configurable"
+      },
+      {
+        "id": "712",
+        "name": "Hard Metric, Standard"
+      },
+      {
+        "id": "217",
+        "name": "Hardware Accessories"
+      },
+      {
+        "id": "792",
+        "name": "Headers, Male Pins"
+      },
+      {
+        "id": "808",
+        "name": "Headers, Plugs and Sockets"
+      },
+      {
+        "id": "793",
+        "name": "Headers, Receptacles, Female Sockets"
+      },
+      {
+        "id": "762",
+        "name": "Heavy Duty Connector Accessories"
+      },
+      {
+        "id": "1012",
+        "name": "Hot Swap Controllers"
+      },
+      {
+        "id": "822",
+        "name": "Housings, Boots"
+      },
+      {
+        "id": "605",
+        "name": "Humidity, Moisture Sensors"
+      },
+      {
+        "id": "954",
+        "name": "I/O Expanders"
+      },
+      {
+        "id": "800",
+        "name": "IC Sockets"
+      },
+      {
+        "id": "1439",
+        "name": "IGBT Modules"
+      },
+      {
+        "id": "1259",
+        "name": "Image Sensors, Camera"
+      },
+      {
+        "id": "1251",
+        "name": "IMUs (Inertial Measurement Units)"
+      },
+      {
+        "id": "240",
+        "name": "Industrial Automation Accessories"
+      },
+      {
+        "id": "528",
+        "name": "Industrial Relays"
+      },
+      {
+        "id": "771",
+        "name": "Inline Module Sockets"
+      },
+      {
+        "id": "1441",
+        "name": "Instrumentation, Op Amps, Buffer Amps"
+      },
+      {
+        "id": "949",
+        "name": "Interface Controllers"
+      },
+      {
+        "id": "606",
+        "name": "IrDA Transceiver Modules"
+      },
+      {
+        "id": "266",
+        "name": "Isolators - Gate Drivers"
+      },
+      {
+        "id": "191",
+        "name": "JFETs"
+      },
+      {
+        "id": "403",
+        "name": "Laser Diodes, Modules"
+      },
+      {
+        "id": "977",
+        "name": "Latches"
+      },
+      {
+        "id": "405",
+        "name": "LCD, OLED, Graphic"
+      },
+      {
+        "id": "406",
+        "name": "LED Addressable, Specialty"
+      },
+      {
+        "id": "407",
+        "name": "LED Character and Numeric"
+      },
+      {
+        "id": "409",
+        "name": "LED Color Lighting"
+      },
+      {
+        "id": "1014",
+        "name": "LED Drivers ICs"
+      },
+      {
+        "id": "411",
+        "name": "LED Emitters - Infrared, UV, Visible"
+      },
+      {
+        "id": "412",
+        "name": "LED Indication - Discrete"
+      },
+      {
+        "id": "415",
+        "name": "LED White Lighting"
+      },
+      {
+        "id": "1015",
+        "name": "Lighting, Ballast Controllers"
+      },
+      {
+        "id": "639",
+        "name": "Limit Switches"
+      },
+      {
+        "id": "968",
+        "name": "Linear Comparators"
+      },
+      {
+        "id": "1244",
+        "name": "Linear, Compass (ICs)"
+      },
+      {
+        "id": "971",
+        "name": "Logic Comparators"
+      },
+      {
+        "id": "1033",
+        "name": "Logic Output Optoisolators"
+      },
+      {
+        "id": "825",
+        "name": "Magnetic Wire Connectors"
+      },
+      {
+        "id": "640",
+        "name": "Magnetic, Reed Switches"
+      },
+      {
+        "id": "1288",
+        "name": "Memory (ICs)"
+      },
+      {
+        "id": "1102",
+        "name": "Memory Card, Module Accessories"
+      },
+      {
+        "id": "1103",
+        "name": "Memory Cards"
+      },
+      {
+        "id": "941",
+        "name": "Microcontrollers"
+      },
+      {
+        "id": "54",
+        "name": "Microphones"
+      },
+      {
+        "id": "943",
+        "name": "Microprocessors"
+      },
+      {
+        "id": "699",
+        "name": "Mixed Technology"
+      },
+      {
+        "id": "955",
+        "name": "Modems - ICs and Modules"
+      },
+      {
+        "id": "776",
+        "name": "Modular/Ethernet Connector Adapters"
+      },
+      {
+        "id": "777",
+        "name": "Modular/Ethernet Connector Jacks"
+      },
+      {
+        "id": "778",
+        "name": "Modular/Ethernet Connector Jacks With Magnetics"
+      },
+      {
+        "id": "956",
+        "name": "Modules"
+      },
+      {
+        "id": "1174",
+        "name": "Monolithic Crystals"
+      },
+      {
+        "id": "1016",
+        "name": "Motor Drivers, Controllers"
+      },
+      {
+        "id": "357",
+        "name": "Motors - AC, DC"
+      },
+      {
+        "id": "744",
+        "name": "Multi Purpose"
+      },
+      {
+        "id": "978",
+        "name": "Multivibrators"
+      },
+      {
+        "id": "643",
+        "name": "Navigation Switches, Joystick"
+      },
+      {
+        "id": "1272",
+        "name": "NTC Thermistors"
+      },
+      {
+        "id": "220",
+        "name": "Nuts"
+      },
+      {
+        "id": "423",
+        "name": "Optic Spacers, Standoffs"
+      },
+      {
+        "id": "1401",
+        "name": "Optical Audio Cables Assemblies"
+      },
+      {
+        "id": "1253",
+        "name": "Optical Motion Sensors"
+      },
+      {
+        "id": "419",
+        "name": "Optoelectronics Accessories"
+      },
+      {
+        "id": "1017",
+        "name": "OR Controllers, Ideal Diodes"
+      },
+      {
+        "id": "1157",
+        "name": "Oscillators"
+      },
+      {
+        "id": "773",
+        "name": "PC Card Sockets"
+      },
+      {
+        "id": "1018",
+        "name": "PFC (Power Factor Correction)"
+      },
+      {
+        "id": "1262",
+        "name": "Photo Detectors - Remote Receiver"
+      },
+      {
+        "id": "1263",
+        "name": "Photodiodes"
+      },
+      {
+        "id": "1265",
+        "name": "Photointerrupters - Slot Type - Transistor Output"
+      },
+      {
+        "id": "1267",
+        "name": "Phototransistors"
+      },
+      {
+        "id": "944",
+        "name": "PLDs (Programmable Logic Device)"
+      },
+      {
+        "id": "76",
+        "name": "Pluggable Cables Assemblies"
+      },
+      {
+        "id": "786",
+        "name": "Pluggable Connector Accessories"
+      },
+      {
+        "id": "787",
+        "name": "Pluggable Connector Assemblies"
+      },
+      {
+        "id": "703",
+        "name": "Plugs and Receptacles"
+      },
+      {
+        "id": "721",
+        "name": "Power Connectors"
+      },
+      {
+        "id": "1019",
+        "name": "Power Distribution Switches, Load Drivers"
+      },
+      {
+        "id": "186",
+        "name": "Power Driver Modules"
+      },
+      {
+        "id": "704",
+        "name": "Power Entry Connector Accessories"
+      },
+      {
+        "id": "1020",
+        "name": "Power Management - Specialized"
+      },
+      {
+        "id": "1021",
+        "name": "Power Over Ethernet (PoE) Controllers"
+      },
+      {
+        "id": "533",
+        "name": "Power Relays"
+      },
+      {
+        "id": "1022",
+        "name": "Power Supply Controllers, Monitors"
+      },
+      {
+        "id": "690",
+        "name": "Power Transformers"
+      },
+      {
+        "id": "77",
+        "name": "Power, Line Cables and Extension Cords Assemblies"
+      },
+      {
+        "id": "615",
+        "name": "Pressure Sensors, Transducers"
+      },
+      {
+        "id": "894",
+        "name": "Pressure Sensors, Transducers - Industrial"
+      },
+      {
+        "id": "1159",
+        "name": "Programmable Oscillators"
+      },
+      {
+        "id": "928",
+        "name": "Programmable Timers and Oscillators"
+      },
+      {
+        "id": "181",
+        "name": "Programmers, Emulators, and Debuggers"
+      },
+      {
+        "id": "127",
+        "name": "PTC Resettable Fuses"
+      },
+      {
+        "id": "1273",
+        "name": "PTC Thermistors"
+      },
+      {
+        "id": "691",
+        "name": "Pulse Transformers"
+      },
+      {
+        "id": "645",
+        "name": "Pushbutton Switches"
+      },
+      {
+        "id": "828",
+        "name": "Quick Connects, Quick Disconnect Connectors"
+      },
+      {
+        "id": "929",
+        "name": "Real Time Clocks"
+      },
+      {
+        "id": "78",
+        "name": "Rectangular Cable Assemblies"
+      },
+      {
+        "id": "795",
+        "name": "Rectangular Connector Accessories"
+      },
+      {
+        "id": "796",
+        "name": "Rectangular Connector Adapters"
+      },
+      {
+        "id": "797",
+        "name": "Rectangular Connector Contacts"
+      },
+      {
+        "id": "798",
+        "name": "Rectangular Connector Housings"
+      },
+      {
+        "id": "1268",
+        "name": "Reflective - Analog Output"
+      },
+      {
+        "id": "537",
+        "name": "Relay Sockets"
+      },
+      {
+        "id": "1200",
+        "name": "Resistor Networks, Arrays"
+      },
+      {
+        "id": "1160",
+        "name": "Resonators"
+      },
+      {
+        "id": "542",
+        "name": "RF Amplifiers"
+      },
+      {
+        "id": "543",
+        "name": "RF Antennas"
+      },
+      {
+        "id": "546",
+        "name": "RF Detectors"
+      },
+      {
+        "id": "859",
+        "name": "RF Diodes"
+      },
+      {
+        "id": "547",
+        "name": "RF Directional Coupler"
+      },
+      {
+        "id": "1435",
+        "name": "RF FETs, MOSFETs"
+      },
+      {
+        "id": "1176",
+        "name": "RF Filters"
+      },
+      {
+        "id": "548",
+        "name": "RF Front End (LNA + PA)"
+      },
+      {
+        "id": "549",
+        "name": "RF Misc ICs and Modules"
+      },
+      {
+        "id": "550",
+        "name": "RF Mixers"
+      },
+      {
+        "id": "552",
+        "name": "RF Multiplexers"
+      },
+      {
+        "id": "554",
+        "name": "RF Power Dividers/Splitters"
+      },
+      {
+        "id": "556",
+        "name": "RF Receivers"
+      },
+      {
+        "id": "558",
+        "name": "RF Switches"
+      },
+      {
+        "id": "559",
+        "name": "RF Transceiver ICs"
+      },
+      {
+        "id": "560",
+        "name": "RF Transceiver Modules and Modems"
+      },
+      {
+        "id": "561",
+        "name": "RF Transmitters"
+      },
+      {
+        "id": "854",
+        "name": "RF, RFID, Wireless Evaluation Boards"
+      },
+      {
+        "id": "562",
+        "name": "RFI and EMI - Contacts, Fingerstock and Gaskets"
+      },
+      {
+        "id": "563",
+        "name": "RFI and EMI - Shielding and Absorbing Materials"
+      },
+      {
+        "id": "566",
+        "name": "RFID Reader Modules"
+      },
+      {
+        "id": "568",
+        "name": "RFID, RF Access, Monitoring ICs"
+      },
+      {
+        "id": "829",
+        "name": "Ring Connectors"
+      },
+      {
+        "id": "1023",
+        "name": "RMS to DC Converters"
+      },
+      {
+        "id": "647",
+        "name": "Rocker Switches"
+      },
+      {
+        "id": "648",
+        "name": "Rotary Switches"
+      },
+      {
+        "id": "1274",
+        "name": "RTD (Resistance Temperature Detector)"
+      },
+      {
+        "id": "1308",
+        "name": "Safety Relays"
+      },
+      {
+        "id": "1177",
+        "name": "SAW Filters"
+      },
+      {
+        "id": "830",
+        "name": "Screw Connectors"
+      },
+      {
+        "id": "222",
+        "name": "Screws"
+      },
+      {
+        "id": "864",
+        "name": "SCRs"
+      },
+      {
+        "id": "865",
+        "name": "SCRs - Modules"
+      },
+      {
+        "id": "649",
+        "name": "Selector Switches"
+      },
+      {
+        "id": "957",
+        "name": "Sensor and Detector Interfaces"
+      },
+      {
+        "id": "855",
+        "name": "Sensor Evaluation Boards"
+      },
+      {
+        "id": "958",
+        "name": "Sensor, Capacitive Touch"
+      },
+      {
+        "id": "959",
+        "name": "Serializers, Deserializers"
+      },
+      {
+        "id": "980",
+        "name": "Shift Registers"
+      },
+      {
+        "id": "227",
+        "name": "Shims"
+      },
+      {
+        "id": "171",
+        "name": "Shunts, Jumpers"
+      },
+      {
+        "id": "960",
+        "name": "Signal Buffers, Repeaters, Splitters"
+      },
+      {
+        "id": "534",
+        "name": "Signal Relays"
+      },
+      {
+        "id": "981",
+        "name": "Signal Switches, Multiplexers, Decoders"
+      },
+      {
+        "id": "1425",
+        "name": "Single Bipolar Transistors"
+      },
+      {
+        "id": "90",
+        "name": "Single Conductor Cables (Hook-Up Wire)"
+      },
+      {
+        "id": "1430",
+        "name": "Single Diodes"
+      },
+      {
+        "id": "1436",
+        "name": "Single FETs, MOSFETs"
+      },
+      {
+        "id": "1440",
+        "name": "Single IGBTs"
+      },
+      {
+        "id": "1431",
+        "name": "Single Zener Diodes"
+      },
+      {
+        "id": "1426",
+        "name": "Single, Pre-Biased Bipolar Transistors"
+      },
+      {
+        "id": "1193",
+        "name": "Slide Potentiometers"
+      },
+      {
+        "id": "650",
+        "name": "Slide Switches"
+      },
+      {
+        "id": "803",
+        "name": "Solid State Lighting Connector Accessories"
+      },
+      {
+        "id": "804",
+        "name": "Solid State Lighting Connector Assemblies"
+      },
+      {
+        "id": "805",
+        "name": "Solid State Lighting Connector Contacts"
+      },
+      {
+        "id": "538",
+        "name": "Solid State Relays (SSR)"
+      },
+      {
+        "id": "55",
+        "name": "Speakers"
+      },
+      {
+        "id": "1443",
+        "name": "Special Purpose Amplifiers"
+      },
+      {
+        "id": "1024",
+        "name": "Special Purpose Regulators"
+      },
+      {
+        "id": "962",
+        "name": "Specialized"
+      },
+      {
+        "id": "81",
+        "name": "Specialized Cable Assemblies"
+      },
+      {
+        "id": "713",
+        "name": "Specialized Connectors"
+      },
+      {
+        "id": "264",
+        "name": "Specialized ICs"
+      },
+      {
+        "id": "1105",
+        "name": "Specialized Memory Products"
+      },
+      {
+        "id": "625",
+        "name": "Specialized Sensors"
+      },
+      {
+        "id": "982",
+        "name": "Specialty Logic"
+      },
+      {
+        "id": "799",
+        "name": "Spring Loaded"
+      },
+      {
+        "id": "226",
+        "name": "Springs"
+      },
+      {
+        "id": "1025",
+        "name": "Supervisors"
+      },
+      {
+        "id": "700",
+        "name": "Surge Protection Devices (SPDs)"
+      },
+      {
+        "id": "128",
+        "name": "Surge Suppression ICs"
+      },
+      {
+        "id": "1246",
+        "name": "Switches (Solid State)"
+      },
+      {
+        "id": "651",
+        "name": "Tactile Switches"
+      },
+      {
+        "id": "1149",
+        "name": "Tantalum - Polymer Capacitors"
+      },
+      {
+        "id": "1150",
+        "name": "Tantalum Capacitors"
+      },
+      {
+        "id": "963",
+        "name": "Telecom"
+      },
+      {
+        "id": "834",
+        "name": "Terminal Accessories"
+      },
+      {
+        "id": "129",
+        "name": "Thermal Cutoffs (Thermal Fuses)"
+      },
+      {
+        "id": "1026",
+        "name": "Thermal Management"
+      },
+      {
+        "id": "1275",
+        "name": "Thermocouples, Temperature Probes"
+      },
+      {
+        "id": "897",
+        "name": "Thermostats - Mechanical - Industrial"
+      },
+      {
+        "id": "1277",
+        "name": "Thermostats - Solid State"
+      },
+      {
+        "id": "1151",
+        "name": "Thin Film Capacitors"
+      },
+      {
+        "id": "1329",
+        "name": "Throat clamps"
+      },
+      {
+        "id": "1203",
+        "name": "Through Hole Resistors"
+      },
+      {
+        "id": "652",
+        "name": "Thumbwheel Switches"
+      },
+      {
+        "id": "701",
+        "name": "Thyristors (TSS)"
+      },
+      {
+        "id": "653",
+        "name": "Toggle Switches"
+      },
+      {
+        "id": "935",
+        "name": "Touch Screen Controllers"
+      },
+      {
+        "id": "1034",
+        "name": "Transistor, Photovoltaic Output Optoisolators"
+      },
+      {
+        "id": "983",
+        "name": "Translators, Level Shifters"
+      },
+      {
+        "id": "1035",
+        "name": "Triac, SCR Output Optoisolators"
+      },
+      {
+        "id": "866",
+        "name": "TRIACs"
+      },
+      {
+        "id": "1195",
+        "name": "Trimmer Potentiometers"
+      },
+      {
+        "id": "702",
+        "name": "TVS Diodes"
+      },
+      {
+        "id": "629",
+        "name": "Ultrasonic Receivers, Transmitters"
+      },
+      {
+        "id": "984",
+        "name": "Universal Bus Functions"
+      },
+      {
+        "id": "840",
+        "name": "USB, DVI, HDMI Connector Accessories"
+      },
+      {
+        "id": "841",
+        "name": "USB, DVI, HDMI Connector Adapters"
+      },
+      {
+        "id": "842",
+        "name": "USB, DVI, HDMI Connector Assemblies"
+      },
+      {
+        "id": "1027",
+        "name": "V/F and F/V Converters"
+      },
+      {
+        "id": "860",
+        "name": "Variable Capacitance (Varicaps, Varactors)"
+      },
+      {
+        "id": "131",
+        "name": "Varistors, MOVs"
+      },
+      {
+        "id": "1162",
+        "name": "VCOs (Voltage Controlled Oscillators)"
+      },
+      {
+        "id": "1255",
+        "name": "Vibration Sensors"
+      },
+      {
+        "id": "1442",
+        "name": "Video Amps and Modules"
+      },
+      {
+        "id": "1028",
+        "name": "Voltage Reference"
+      },
+      {
+        "id": "1029",
+        "name": "Voltage Regulators - DC DC Switching Regulators"
+      },
+      {
+        "id": "1030",
+        "name": "Voltage Regulators - Linear + Switching"
+      },
+      {
+        "id": "1032",
+        "name": "Voltage Regulators - Linear, Low Drop Out (LDO) Regulators"
+      },
+      {
+        "id": "838",
+        "name": "Wire Splice Connectors"
+      },
+      {
+        "id": "819",
+        "name": "Wire to Board"
+      },
+      {
+        "id": "839",
+        "name": "Wire to Board Connectors"
+      },
+      {
+        "id": "91",
+        "name": "Wire Wrap"
+      },
+      {
+        "id": "1182",
+        "name": "Wireless Charging Coils"
+      },
+      {
+        "id": "1432",
+        "name": "Zener Diode Arrays"
+      }
+    ],
+    "Manufacturer": [
+      {
+        "id": "1136",
+        "name": "ABRACON"
+      },
+      {
+        "id": "178",
+        "name": "ADI"
+      },
+      {
+        "id": "190",
+        "name": "Advanced Monolithic Systems"
+      },
+      {
+        "id": "15618",
+        "name": "AFE"
+      },
+      {
+        "id": "15179",
+        "name": "AGMSEMI"
+      },
+      {
+        "id": "944",
+        "name": "Ai-Thinker"
+      },
+      {
+        "id": "18510",
+        "name": "AIDE CAPACITOR"
+      },
+      {
+        "id": "1052",
+        "name": "AISHI"
+      },
+      {
+        "id": "306",
+        "name": "ALLEGRO"
+      },
+      {
+        "id": "12288",
+        "name": "Alliance Memory"
+      },
+      {
+        "id": "910",
+        "name": "Allwinner Tech"
+      },
+      {
+        "id": "967",
+        "name": "ALPSALPINE"
+      },
+      {
+        "id": "304",
+        "name": "AMD/XILINX"
+      },
+      {
+        "id": "12329",
+        "name": "Amicc"
+      },
+      {
+        "id": "11640",
+        "name": "AMPAK"
+      },
+      {
+        "id": "815",
+        "name": "Amphenol"
+      },
+      {
+        "id": "454",
+        "name": "AMS"
+      },
+      {
+        "id": "15460",
+        "name": "amsem"
+      },
+      {
+        "id": "11549",
+        "name": "AnBon"
+      },
+      {
+        "id": "189",
+        "name": "AOS"
+      },
+      {
+        "id": "15783",
+        "name": "AOTE"
+      },
+      {
+        "id": "11986",
+        "name": "Applied Power"
+      },
+      {
+        "id": "17375",
+        "name": "APSEMI"
+      },
+      {
+        "id": "15280",
+        "name": "APV"
+      },
+      {
+        "id": "13426",
+        "name": "ARK micro"
+      },
+      {
+        "id": "12248",
+        "name": "ARTERY"
+      },
+      {
+        "id": "756",
+        "name": "Avia Semicon (Xiamen)"
+      },
+      {
+        "id": "11854",
+        "name": "baocheng"
+      },
+      {
+        "id": "12175",
+        "name": "BAT WIRELESS"
+      },
+      {
+        "id": "1022",
+        "name": "BEKEN"
+      },
+      {
+        "id": "11873",
+        "name": "BERYL Electronic Tech"
+      },
+      {
+        "id": "12424",
+        "name": "BHFUSE"
+      },
+      {
+        "id": "12606",
+        "name": "BNstar"
+      },
+      {
+        "id": "1281",
+        "name": "BOCHEN"
+      },
+      {
+        "id": "86",
+        "name": "BOOMELE(Boom Precision Elec)"
+      },
+      {
+        "id": "11393",
+        "name": "BORN"
+      },
+      {
+        "id": "916",
+        "name": "Bosch"
+      },
+      {
+        "id": "15538",
+        "name": "Bossie"
+      },
+      {
+        "id": "377",
+        "name": "BOURNS"
+      },
+      {
+        "id": "890",
+        "name": "Brightking"
+      },
+      {
+        "id": "738",
+        "name": "Broadcom"
+      },
+      {
+        "id": "16108",
+        "name": "BXCONN"
+      },
+      {
+        "id": "12737",
+        "name": "BZCN"
+      },
+      {
+        "id": "12474",
+        "name": "BZXC"
+      },
+      {
+        "id": "12353",
+        "name": "CAX"
+      },
+      {
+        "id": "15353",
+        "name": "CAZN"
+      },
+      {
+        "id": "11714",
+        "name": "CCTC"
+      },
+      {
+        "id": "12642",
+        "name": "CDA"
+      },
+      {
+        "id": "12191",
+        "name": "Ceaiya"
+      },
+      {
+        "id": "11869",
+        "name": "CENKER"
+      },
+      {
+        "id": "11678",
+        "name": "CHAMPION"
+      },
+      {
+        "id": "15818",
+        "name": "CHANGXING ELECTRONICS"
+      },
+      {
+        "id": "452",
+        "name": "Changzhou Starsea Elec"
+      },
+      {
+        "id": "24412",
+        "name": "Chao He"
+      },
+      {
+        "id": "17513",
+        "name": "ChengTao"
+      },
+      {
+        "id": "15372",
+        "name": "CHIN-BAN"
+      },
+      {
+        "id": "11509",
+        "name": "Chinamobile"
+      },
+      {
+        "id": "12099",
+        "name": "Chinocera"
+      },
+      {
+        "id": "12055",
+        "name": "Chipanalog"
+      },
+      {
+        "id": "16995",
+        "name": "ChipNobo"
+      },
+      {
+        "id": "757",
+        "name": "CHIPSEA"
+      },
+      {
+        "id": "25020",
+        "name": "CHONGTIAN"
+      },
+      {
+        "id": "16239",
+        "name": "ChuangHui"
+      },
+      {
+        "id": "15535",
+        "name": "chxunda"
+      },
+      {
+        "id": "11512",
+        "name": "Cixi Kefa Elec"
+      },
+      {
+        "id": "11425",
+        "name": "cjiang"
+      },
+      {
+        "id": "12490",
+        "name": "CJKJ"
+      },
+      {
+        "id": "15188",
+        "name": "Cmos"
+      },
+      {
+        "id": "12021",
+        "name": "CND-tek"
+      },
+      {
+        "id": "15742",
+        "name": "cntitle"
+      },
+      {
+        "id": "11602",
+        "name": "Coilank"
+      },
+      {
+        "id": "826",
+        "name": "Coilcraft"
+      },
+      {
+        "id": "16599",
+        "name": "coileasy"
+      },
+      {
+        "id": "11934",
+        "name": "COILMX"
+      },
+      {
+        "id": "848",
+        "name": "CONNFLY Elec"
+      },
+      {
+        "id": "12262",
+        "name": "COSINE"
+      },
+      {
+        "id": "11746",
+        "name": "COV"
+      },
+      {
+        "id": "12759",
+        "name": "CST"
+      },
+      {
+        "id": "15461",
+        "name": "CTR"
+      },
+      {
+        "id": "11980",
+        "name": "CYBERSEN"
+      },
+      {
+        "id": "17412",
+        "name": "D-Robotics"
+      },
+      {
+        "id": "24095",
+        "name": "DDF"
+      },
+      {
+        "id": "13141",
+        "name": "DDY"
+      },
+      {
+        "id": "13026",
+        "name": "DEALON"
+      },
+      {
+        "id": "15451",
+        "name": "DEREN"
+      },
+      {
+        "id": "11570",
+        "name": "Dersonic"
+      },
+      {
+        "id": "12428",
+        "name": "DEXU Electronics"
+      },
+      {
+        "id": "296",
+        "name": "DIODES"
+      },
+      {
+        "id": "11525",
+        "name": "DIOTEC"
+      },
+      {
+        "id": "964",
+        "name": "DIYI Elec Tech"
+      },
+      {
+        "id": "15765",
+        "name": "DLL"
+      },
+      {
+        "id": "12498",
+        "name": "DMBJ"
+      },
+      {
+        "id": "16607",
+        "name": "DOINGTER"
+      },
+      {
+        "id": "11352",
+        "name": "Dongguan Mentech Optical & Magnetic"
+      },
+      {
+        "id": "11964",
+        "name": "DORABO"
+      },
+      {
+        "id": "12229",
+        "name": "dosinconn"
+      },
+      {
+        "id": "11716",
+        "name": "DOWO"
+      },
+      {
+        "id": "15481",
+        "name": "Dragonstate"
+      },
+      {
+        "id": "11933",
+        "name": "DreamLNK"
+      },
+      {
+        "id": "15341",
+        "name": "DSTECH"
+      },
+      {
+        "id": "943",
+        "name": "ECE"
+      },
+      {
+        "id": "18256",
+        "name": "Econd"
+      },
+      {
+        "id": "857",
+        "name": "EG Micro"
+      },
+      {
+        "id": "14038",
+        "name": "ElecSuper"
+      },
+      {
+        "id": "220",
+        "name": "EPSON"
+      },
+      {
+        "id": "877",
+        "name": "ESPRESSIF"
+      },
+      {
+        "id": "138",
+        "name": "EVERLIGHT"
+      },
+      {
+        "id": "15453",
+        "name": "EVISUN"
+      },
+      {
+        "id": "16251",
+        "name": "Existar"
+      },
+      {
+        "id": "13136",
+        "name": "FANGCHENG"
+      },
+      {
+        "id": "24398",
+        "name": "FAUKU"
+      },
+      {
+        "id": "12635",
+        "name": "FG"
+      },
+      {
+        "id": "63",
+        "name": "FH"
+      },
+      {
+        "id": "13046",
+        "name": "FOJAN"
+      },
+      {
+        "id": "15954",
+        "name": "FOLLON"
+      },
+      {
+        "id": "12230",
+        "name": "FORESEE"
+      },
+      {
+        "id": "15272",
+        "name": "Forsinve"
+      },
+      {
+        "id": "13045",
+        "name": "FOSAN"
+      },
+      {
+        "id": "267",
+        "name": "FTDI"
+      },
+      {
+        "id": "12317",
+        "name": "FTR"
+      },
+      {
+        "id": "221",
+        "name": "FUJITSU"
+      },
+      {
+        "id": "15732",
+        "name": "Full-Way"
+      },
+      {
+        "id": "12406",
+        "name": "FUXINSEMI"
+      },
+      {
+        "id": "12389",
+        "name": "G-Switch"
+      },
+      {
+        "id": "457",
+        "name": "GigaDevice Semicon Beijing"
+      },
+      {
+        "id": "11545",
+        "name": "GOFORD"
+      },
+      {
+        "id": "13157",
+        "name": "GONGMOSEMI"
+      },
+      {
+        "id": "12245",
+        "name": "GOODWORK"
+      },
+      {
+        "id": "15325",
+        "name": "GOSEMICON"
+      },
+      {
+        "id": "18721",
+        "name": "GREENMICRO"
+      },
+      {
+        "id": "11739",
+        "name": "GTL-POWER"
+      },
+      {
+        "id": "11439",
+        "name": "Guangdong Hottech"
+      },
+      {
+        "id": "11401",
+        "name": "Guangdong TOPAZ Elec Tech"
+      },
+      {
+        "id": "24911",
+        "name": "Guiguang light"
+      },
+      {
+        "id": "24427",
+        "name": "GUOCONN"
+      },
+      {
+        "id": "25414",
+        "name": "Gyunrui"
+      },
+      {
+        "id": "12515",
+        "name": "Hallwee"
+      },
+      {
+        "id": "12025",
+        "name": "Hanbo Electronic"
+      },
+      {
+        "id": "15277",
+        "name": "HanElectricity"
+      },
+      {
+        "id": "370",
+        "name": "HANRUN(Zhongshan HanRun Elec)"
+      },
+      {
+        "id": "13175",
+        "name": "HANSCHIP semiconductor"
+      },
+      {
+        "id": "14053",
+        "name": "hanxia"
+      },
+      {
+        "id": "12047",
+        "name": "HCI"
+      },
+      {
+        "id": "12732",
+        "name": "HCTL"
+      },
+      {
+        "id": "12303",
+        "name": "HD"
+      },
+      {
+        "id": "13047",
+        "name": "HDGC"
+      },
+      {
+        "id": "16616",
+        "name": "HENGTUO"
+      },
+      {
+        "id": "15271",
+        "name": "HenryTech"
+      },
+      {
+        "id": "15359",
+        "name": "HeYangTek"
+      },
+      {
+        "id": "18884",
+        "name": "HH"
+      },
+      {
+        "id": "11515",
+        "name": "HI-LINK"
+      },
+      {
+        "id": "11741",
+        "name": "Hichips"
+      },
+      {
+        "id": "15370",
+        "name": "HL"
+      },
+      {
+        "id": "17129",
+        "name": "HMTCONN"
+      },
+      {
+        "id": "11834",
+        "name": "HOAUC"
+      },
+      {
+        "id": "812",
+        "name": "HOLTEK"
+      },
+      {
+        "id": "441",
+        "name": "Honeywell"
+      },
+      {
+        "id": "15376",
+        "name": "Hong Cheng"
+      },
+      {
+        "id": "12257",
+        "name": "Hongda"
+      },
+      {
+        "id": "291",
+        "name": "HONGFA"
+      },
+      {
+        "id": "11520",
+        "name": "HONGLITRONIC"
+      },
+      {
+        "id": "991",
+        "name": "Honor Elec"
+      },
+      {
+        "id": "11587",
+        "name": "HOOYA"
+      },
+      {
+        "id": "13390",
+        "name": "HRE"
+      },
+      {
+        "id": "13168",
+        "name": "HRK"
+      },
+      {
+        "id": "1007",
+        "name": "HRS"
+      },
+      {
+        "id": "13150",
+        "name": "HS"
+      },
+      {
+        "id": "11450",
+        "name": "HT(Shenzhen Jinyu Semicon)"
+      },
+      {
+        "id": "12706",
+        "name": "HTCSEMI"
+      },
+      {
+        "id": "1082",
+        "name": "Huaneng"
+      },
+      {
+        "id": "12170",
+        "name": "HUAXIN"
+      },
+      {
+        "id": "15355",
+        "name": "huaxindianzi"
+      },
+      {
+        "id": "11756",
+        "name": "HUAYI"
+      },
+      {
+        "id": "70",
+        "name": "Hubei KENTO Elec"
+      },
+      {
+        "id": "16951",
+        "name": "HUIJUN"
+      },
+      {
+        "id": "13318",
+        "name": "Huixin"
+      },
+      {
+        "id": "15240",
+        "name": "Huiyuan crystal"
+      },
+      {
+        "id": "13437",
+        "name": "HXY MOSFET"
+      },
+      {
+        "id": "12450",
+        "name": "HYHONGYEX"
+      },
+      {
+        "id": "223",
+        "name": "HYNIX"
+      },
+      {
+        "id": "11586",
+        "name": "HYP"
+      },
+      {
+        "id": "879",
+        "name": "IC Plus"
+      },
+      {
+        "id": "11297",
+        "name": "ICT"
+      },
+      {
+        "id": "1173",
+        "name": "IHHEC"
+      },
+      {
+        "id": "14050",
+        "name": "iModule"
+      },
+      {
+        "id": "330",
+        "name": "Infineon"
+      },
+      {
+        "id": "199",
+        "name": "Infineon/CYPRESS"
+      },
+      {
+        "id": "12884",
+        "name": "Inolux"
+      },
+      {
+        "id": "11740",
+        "name": "INPAQ"
+      },
+      {
+        "id": "227",
+        "name": "Intel/Altera"
+      },
+      {
+        "id": "15462",
+        "name": "ISOMICRON"
+      },
+      {
+        "id": "230",
+        "name": "ISSI"
+      },
+      {
+        "id": "11350",
+        "name": "JAE Electronics"
+      },
+      {
+        "id": "13495",
+        "name": "JARSON"
+      },
+      {
+        "id": "12686",
+        "name": "JASN"
+      },
+      {
+        "id": "16697",
+        "name": "JBL"
+      },
+      {
+        "id": "419",
+        "name": "JDTfuse"
+      },
+      {
+        "id": "11954",
+        "name": "JETEKPS"
+      },
+      {
+        "id": "11947",
+        "name": "JGHC"
+      },
+      {
+        "id": "15617",
+        "name": "jianfu"
+      },
+      {
+        "id": "18279",
+        "name": "JIERR"
+      },
+      {
+        "id": "11870",
+        "name": "JILN"
+      },
+      {
+        "id": "11735",
+        "name": "Jing Extension of the Electronic Co."
+      },
+      {
+        "id": "1190",
+        "name": "Jingdao Microelectronics"
+      },
+      {
+        "id": "12581",
+        "name": "JingYang"
+      },
+      {
+        "id": "14052",
+        "name": "JK-ET"
+      },
+      {
+        "id": "18554",
+        "name": "JLYE"
+      },
+      {
+        "id": "18565",
+        "name": "JMEconn"
+      },
+      {
+        "id": "13487",
+        "name": "JOEY"
+      },
+      {
+        "id": "1153",
+        "name": "Joint Tech Elec"
+      },
+      {
+        "id": "64",
+        "name": "JSCJ"
+      },
+      {
+        "id": "12313",
+        "name": "JSMSEMI"
+      },
+      {
+        "id": "853",
+        "name": "JST"
+      },
+      {
+        "id": "349",
+        "name": "JUSHUO"
+      },
+      {
+        "id": "13374",
+        "name": "JUXING"
+      },
+      {
+        "id": "16624",
+        "name": "JXTCONN"
+      },
+      {
+        "id": "12202",
+        "name": "JYJE"
+      },
+      {
+        "id": "11478",
+        "name": "KANGNEX"
+      },
+      {
+        "id": "13447",
+        "name": "kangshen"
+      },
+      {
+        "id": "268",
+        "name": "KEC"
+      },
+      {
+        "id": "435",
+        "name": "KEMET"
+      },
+      {
+        "id": "12203",
+        "name": "KFSON"
+      },
+      {
+        "id": "17159",
+        "name": "Khon"
+      },
+      {
+        "id": "11647",
+        "name": "kinghelm"
+      },
+      {
+        "id": "12066",
+        "name": "Kingston"
+      },
+      {
+        "id": "12377",
+        "name": "KIOXIA"
+      },
+      {
+        "id": "12108",
+        "name": "KNSCHA"
+      },
+      {
+        "id": "1194",
+        "name": "Kodenshi AUK"
+      },
+      {
+        "id": "12351",
+        "name": "KOHERelec"
+      },
+      {
+        "id": "947",
+        "name": "Korean Hroparts Elec"
+      },
+      {
+        "id": "15592",
+        "name": "KTP"
+      },
+      {
+        "id": "13024",
+        "name": "KUU"
+      },
+      {
+        "id": "11973",
+        "name": "KYET"
+      },
+      {
+        "id": "1254",
+        "name": "Kyocera AVX"
+      },
+      {
+        "id": "11898",
+        "name": "KYX"
+      },
+      {
+        "id": "14041",
+        "name": "LanTu Micro"
+      },
+      {
+        "id": "142",
+        "name": "Lattice"
+      },
+      {
+        "id": "23848",
+        "name": "LCKELEC"
+      },
+      {
+        "id": "12535",
+        "name": "LEADER"
+      },
+      {
+        "id": "11729",
+        "name": "Legion"
+      },
+      {
+        "id": "11948",
+        "name": "Leiditech"
+      },
+      {
+        "id": "1127",
+        "name": "Lelon"
+      },
+      {
+        "id": "11743",
+        "name": "LGE"
+      },
+      {
+        "id": "15466",
+        "name": "Lian Xin Technology"
+      },
+      {
+        "id": "12531",
+        "name": "Liansheng"
+      },
+      {
+        "id": "17154",
+        "name": "LICQ"
+      },
+      {
+        "id": "18255",
+        "name": "Linepri"
+      },
+      {
+        "id": "15920",
+        "name": "lingxingic"
+      },
+      {
+        "id": "14552",
+        "name": "LINK-PP"
+      },
+      {
+        "id": "12139",
+        "name": "Liown"
+      },
+      {
+        "id": "68",
+        "name": "LITEON"
+      },
+      {
+        "id": "110",
+        "name": "Littelfuse"
+      },
+      {
+        "id": "817",
+        "name": "Littelfuse/IXYS"
+      },
+      {
+        "id": "15752",
+        "name": "LKWIC"
+      },
+      {
+        "id": "11995",
+        "name": "LR"
+      },
+      {
+        "id": "211",
+        "name": "LRC"
+      },
+      {
+        "id": "15257",
+        "name": "Lucki"
+      },
+      {
+        "id": "18832",
+        "name": "luJing"
+      },
+      {
+        "id": "15464",
+        "name": "LUTE"
+      },
+      {
+        "id": "13486",
+        "name": "luxin-semi"
+      },
+      {
+        "id": "15612",
+        "name": "LZTEC"
+      },
+      {
+        "id": "16049",
+        "name": "Magnetsyc"
+      },
+      {
+        "id": "13501",
+        "name": "MASPOWER"
+      },
+      {
+        "id": "15187",
+        "name": "MAX"
+      },
+      {
+        "id": "234",
+        "name": "MAXIM"
+      },
+      {
+        "id": "350",
+        "name": "MaxLinear"
+      },
+      {
+        "id": "164",
+        "name": "MDD(Microdiode Semiconductor)"
+      },
+      {
+        "id": "12649",
+        "name": "MDH"
+      },
+      {
+        "id": "15340",
+        "name": "Megastar"
+      },
+      {
+        "id": "17325",
+        "name": "MEGSINE"
+      },
+      {
+        "id": "11965",
+        "name": "MEIHUA"
+      },
+      {
+        "id": "365",
+        "name": "MetalLions"
+      },
+      {
+        "id": "11859",
+        "name": "Micro Crystal"
+      },
+      {
+        "id": "169",
+        "name": "MICROCHIP"
+      },
+      {
+        "id": "11708",
+        "name": "microgate"
+      },
+      {
+        "id": "739",
+        "name": "micron"
+      },
+      {
+        "id": "250",
+        "name": "MICRONE"
+      },
+      {
+        "id": "12131",
+        "name": "Milliohm"
+      },
+      {
+        "id": "1223",
+        "name": "Mingda Microelectronics"
+      },
+      {
+        "id": "12467",
+        "name": "MINGSTAR"
+      },
+      {
+        "id": "535",
+        "name": "Mini-Circuits"
+      },
+      {
+        "id": "13052",
+        "name": "Minos"
+      },
+      {
+        "id": "15548",
+        "name": "MIRACLE POWER"
+      },
+      {
+        "id": "11930",
+        "name": "MK"
+      },
+      {
+        "id": "787",
+        "name": "MOLEX"
+      },
+      {
+        "id": "14048",
+        "name": "MOT"
+      },
+      {
+        "id": "12667",
+        "name": "MSKSEMI"
+      },
+      {
+        "id": "18875",
+        "name": "MSTM"
+      },
+      {
+        "id": "79",
+        "name": "muRata"
+      },
+      {
+        "id": "1225",
+        "name": "MXIC"
+      },
+      {
+        "id": "12472",
+        "name": "MYOUNG"
+      },
+      {
+        "id": "12731",
+        "name": "Mysentech"
+      },
+      {
+        "id": "11374",
+        "name": "Nanya Tech"
+      },
+      {
+        "id": "966",
+        "name": "NATIONSTAR"
+      },
+      {
+        "id": "11984",
+        "name": "NBC"
+      },
+      {
+        "id": "11347",
+        "name": "NCC"
+      },
+      {
+        "id": "1104",
+        "name": "NCE"
+      },
+      {
+        "id": "15343",
+        "name": "NDP"
+      },
+      {
+        "id": "1101",
+        "name": "Nexperia"
+      },
+      {
+        "id": "15356",
+        "name": "NH"
+      },
+      {
+        "id": "994",
+        "name": "Nichicon"
+      },
+      {
+        "id": "278",
+        "name": "NORDIC"
+      },
+      {
+        "id": "147",
+        "name": "NUVOTON"
+      },
+      {
+        "id": "89",
+        "name": "NXP"
+      },
+      {
+        "id": "413",
+        "name": "OMRON"
+      },
+      {
+        "id": "94",
+        "name": "onsemi"
+      },
+      {
+        "id": "12580",
+        "name": "OPSCO Optoelectronics"
+      },
+      {
+        "id": "15606",
+        "name": "orisilicon"
+      },
+      {
+        "id": "15762",
+        "name": "OSEN"
+      },
+      {
+        "id": "818",
+        "name": "OSRAM"
+      },
+      {
+        "id": "13369",
+        "name": "PAKER"
+      },
+      {
+        "id": "121",
+        "name": "PANASONIC"
+      },
+      {
+        "id": "777",
+        "name": "PANJIT"
+      },
+      {
+        "id": "12096",
+        "name": "PNI"
+      },
+      {
+        "id": "400",
+        "name": "POWER INTEGRATIONS"
+      },
+      {
+        "id": "11940",
+        "name": "POWERBUS"
+      },
+      {
+        "id": "12072",
+        "name": "PROD Tech"
+      },
+      {
+        "id": "12715",
+        "name": "prosemi"
+      },
+      {
+        "id": "746",
+        "name": "PROTEK"
+      },
+      {
+        "id": "1167",
+        "name": "PSA"
+      },
+      {
+        "id": "1037",
+        "name": "pSemi"
+      },
+      {
+        "id": "106",
+        "name": "PTTC(Polytronics Tech)"
+      },
+      {
+        "id": "297",
+        "name": "PULSE"
+      },
+      {
+        "id": "11580",
+        "name": "PUYA"
+      },
+      {
+        "id": "17333",
+        "name": "QNHCHIP"
+      },
+      {
+        "id": "1227",
+        "name": "Qorvo"
+      },
+      {
+        "id": "1213",
+        "name": "Raspberry Pi"
+      },
+      {
+        "id": "12716",
+        "name": "Rayson"
+      },
+      {
+        "id": "318",
+        "name": "REALTEK"
+      },
+      {
+        "id": "15297",
+        "name": "REASUNOS"
+      },
+      {
+        "id": "134",
+        "name": "RENESAS"
+      },
+      {
+        "id": "244",
+        "name": "RICHTEK"
+      },
+      {
+        "id": "12574",
+        "name": "ROCPU Switches"
+      },
+      {
+        "id": "170",
+        "name": "ROHM"
+      },
+      {
+        "id": "851",
+        "name": "ROQANG"
+      },
+      {
+        "id": "951",
+        "name": "Rubycon"
+      },
+      {
+        "id": "1117",
+        "name": "RUILON"
+      },
+      {
+        "id": "13293",
+        "name": "Saiya Sensor"
+      },
+      {
+        "id": "12391",
+        "name": "SAMSUNG"
+      },
+      {
+        "id": "254",
+        "name": "Samsung Electro-Mechanics"
+      },
+      {
+        "id": "11383",
+        "name": "SAMWHA"
+      },
+      {
+        "id": "11938",
+        "name": "Samwin"
+      },
+      {
+        "id": "11414",
+        "name": "SAMYOUNG"
+      },
+      {
+        "id": "18751",
+        "name": "SANHI"
+      },
+      {
+        "id": "17176",
+        "name": "SCILICON"
+      },
+      {
+        "id": "12200",
+        "name": "SCT"
+      },
+      {
+        "id": "11630",
+        "name": "SCTF"
+      },
+      {
+        "id": "17310",
+        "name": "SDTRUVAL"
+      },
+      {
+        "id": "11989",
+        "name": "Seiko"
+      },
+      {
+        "id": "351",
+        "name": "SEMTECH"
+      },
+      {
+        "id": "12483",
+        "name": "SENSORTEK"
+      },
+      {
+        "id": "128",
+        "name": "SHARP"
+      },
+      {
+        "id": "17425",
+        "name": "SHENGYANG"
+      },
+      {
+        "id": "25186",
+        "name": "SHETIME"
+      },
+      {
+        "id": "1138",
+        "name": "Shikues"
+      },
+      {
+        "id": "11955",
+        "name": "SHOU HAN"
+      },
+      {
+        "id": "11353",
+        "name": "Shun Xiang Nuo"
+      },
+      {
+        "id": "11874",
+        "name": "Shuntian"
+      },
+      {
+        "id": "15767",
+        "name": "Sichainsemi"
+      },
+      {
+        "id": "16222",
+        "name": "SiChange"
+      },
+      {
+        "id": "897",
+        "name": "Silergy"
+      },
+      {
+        "id": "197",
+        "name": "SILICON LABS"
+      },
+      {
+        "id": "15945",
+        "name": "Siliup"
+      },
+      {
+        "id": "12705",
+        "name": "Silverlight"
+      },
+      {
+        "id": "16014",
+        "name": "SINEDEVICE"
+      },
+      {
+        "id": "13135",
+        "name": "Sinhoo"
+      },
+      {
+        "id": "295",
+        "name": "SiTime"
+      },
+      {
+        "id": "11603",
+        "name": "SJK"
+      },
+      {
+        "id": "183",
+        "name": "SKYWORKS"
+      },
+      {
+        "id": "11608",
+        "name": "Slkor"
+      },
+      {
+        "id": "12572",
+        "name": "SM Switch"
+      },
+      {
+        "id": "1218",
+        "name": "SOFNG"
+      },
+      {
+        "id": "431",
+        "name": "SOLOMON"
+      },
+      {
+        "id": "444",
+        "name": "Songle Relay"
+      },
+      {
+        "id": "12685",
+        "name": "SOREDE"
+      },
+      {
+        "id": "13181",
+        "name": "SOSET"
+      },
+      {
+        "id": "24071",
+        "name": "SPEIPM"
+      },
+      {
+        "id": "12137",
+        "name": "SPTECH"
+      },
+      {
+        "id": "1056",
+        "name": "SRD"
+      },
+      {
+        "id": "74",
+        "name": "ST"
+      },
+      {
+        "id": "157",
+        "name": "ST(Semtech)"
+      },
+      {
+        "id": "12388",
+        "name": "STEIPU"
+      },
+      {
+        "id": "972",
+        "name": "Sumida"
+      },
+      {
+        "id": "12028",
+        "name": "SUNGMUN"
+      },
+      {
+        "id": "11440",
+        "name": "Sunltech"
+      },
+      {
+        "id": "1195",
+        "name": "SUNMATE Elec"
+      },
+      {
+        "id": "12612",
+        "name": "SUPSiC"
+      },
+      {
+        "id": "12247",
+        "name": "SURGING"
+      },
+      {
+        "id": "427",
+        "name": "TAI-TECH"
+      },
+      {
+        "id": "1112",
+        "name": "Taiwan Semiconductor"
+      },
+      {
+        "id": "392",
+        "name": "Taiyo Yuden"
+      },
+      {
+        "id": "369",
+        "name": "TDK"
+      },
+      {
+        "id": "439",
+        "name": "TDK InvenSense"
+      },
+      {
+        "id": "12270",
+        "name": "TDPOWER"
+      },
+      {
+        "id": "109",
+        "name": "TE Connectivity"
+      },
+      {
+        "id": "12241",
+        "name": "TECH PUBLIC"
+      },
+      {
+        "id": "462",
+        "name": "TECHFUSE"
+      },
+      {
+        "id": "12547",
+        "name": "TFSS"
+      },
+      {
+        "id": "100",
+        "name": "TI"
+      },
+      {
+        "id": "11696",
+        "name": "TKD"
+      },
+      {
+        "id": "12134",
+        "name": "TMI"
+      },
+      {
+        "id": "11541",
+        "name": "TOGIALED"
+      },
+      {
+        "id": "16268",
+        "name": "TOGNJING"
+      },
+      {
+        "id": "12489",
+        "name": "Tokmas"
+      },
+      {
+        "id": "309",
+        "name": "TOP POWER ASIC"
+      },
+      {
+        "id": "486",
+        "name": "TORCH"
+      },
+      {
+        "id": "168",
+        "name": "TOREX"
+      },
+      {
+        "id": "72",
+        "name": "TOSHIBA"
+      },
+      {
+        "id": "11941",
+        "name": "TPOWER"
+      },
+      {
+        "id": "1038",
+        "name": "TRINAMIC"
+      },
+      {
+        "id": "15358",
+        "name": "Tritech-MOS"
+      },
+      {
+        "id": "12297",
+        "name": "TUOZHAN"
+      },
+      {
+        "id": "12376",
+        "name": "TWGMC"
+      },
+      {
+        "id": "83",
+        "name": "TXC"
+      },
+      {
+        "id": "1032",
+        "name": "U-BLOX"
+      },
+      {
+        "id": "12006",
+        "name": "UMAX"
+      },
+      {
+        "id": "11853",
+        "name": "UMW"
+      },
+      {
+        "id": "99",
+        "name": "UNI-ROYAL"
+      },
+      {
+        "id": "13987",
+        "name": "Unictron"
+      },
+      {
+        "id": "12164",
+        "name": "USAKRO"
+      },
+      {
+        "id": "11643",
+        "name": "VBsemi Elec"
+      },
+      {
+        "id": "12189",
+        "name": "VIBRATION"
+      },
+      {
+        "id": "91",
+        "name": "VISHAY"
+      },
+      {
+        "id": "12425",
+        "name": "VISOM"
+      },
+      {
+        "id": "11961",
+        "name": "VO"
+      },
+      {
+        "id": "12356",
+        "name": "Vollgo"
+      },
+      {
+        "id": "17395",
+        "name": "waferbest"
+      },
+      {
+        "id": "450",
+        "name": "Walsin"
+      },
+      {
+        "id": "18304",
+        "name": "WALSON"
+      },
+      {
+        "id": "271",
+        "name": "WCH"
+      },
+      {
+        "id": "13030",
+        "name": "WEIDA"
+      },
+      {
+        "id": "15497",
+        "name": "Wild Goose"
+      },
+      {
+        "id": "387",
+        "name": "Winbond"
+      },
+      {
+        "id": "941",
+        "name": "Winsok Semicon"
+      },
+      {
+        "id": "12551",
+        "name": "wisesun"
+      },
+      {
+        "id": "418",
+        "name": "WIZNET"
+      },
+      {
+        "id": "1250",
+        "name": "Worldsemi"
+      },
+      {
+        "id": "15275",
+        "name": "Wuxi Maxinmicro"
+      },
+      {
+        "id": "18381",
+        "name": "WUXI TOP"
+      },
+      {
+        "id": "15349",
+        "name": "WXNSIC"
+      },
+      {
+        "id": "15584",
+        "name": "XBLW"
+      },
+      {
+        "id": "13273",
+        "name": "XCH"
+      },
+      {
+        "id": "12130",
+        "name": "XFCN"
+      },
+      {
+        "id": "24091",
+        "name": "XHHD"
+      },
+      {
+        "id": "18771",
+        "name": "XHXDZ"
+      },
+      {
+        "id": "948",
+        "name": "XI'AN Aerosemi Tech"
+      },
+      {
+        "id": "12469",
+        "name": "XINGLIGHT"
+      },
+      {
+        "id": "13320",
+        "name": "Xinyangze"
+      },
+      {
+        "id": "18864",
+        "name": "xinyijing"
+      },
+      {
+        "id": "11722",
+        "name": "XKB Connection"
+      },
+      {
+        "id": "445",
+        "name": "XLSEMI"
+      },
+      {
+        "id": "11962",
+        "name": "XMXW"
+      },
+      {
+        "id": "17409",
+        "name": "XNRUSEMI"
+      },
+      {
+        "id": "15267",
+        "name": "XR"
+      },
+      {
+        "id": "12046",
+        "name": "XTALTQ"
+      },
+      {
+        "id": "12264",
+        "name": "XTX"
+      },
+      {
+        "id": "123",
+        "name": "Xucheng Elec"
+      },
+      {
+        "id": "16031",
+        "name": "XUMAO"
+      },
+      {
+        "id": "11687",
+        "name": "XUNPU"
+      },
+      {
+        "id": "15593",
+        "name": "XYECONN"
+      },
+      {
+        "id": "396",
+        "name": "YAGEO"
+      },
+      {
+        "id": "1181",
+        "name": "Yajingxin"
+      },
+      {
+        "id": "1133",
+        "name": "YDS Tech"
+      },
+      {
+        "id": "12510",
+        "name": "YFW"
+      },
+      {
+        "id": "13049",
+        "name": "YIYUAN"
+      },
+      {
+        "id": "15458",
+        "name": "yiyuanxny"
+      },
+      {
+        "id": "11837",
+        "name": "YJYCOIN"
+      },
+      {
+        "id": "13306",
+        "name": "YLPTEC"
+      },
+      {
+        "id": "11692",
+        "name": "Ymin"
+      },
+      {
+        "id": "13025",
+        "name": "YONGYUTAI"
+      },
+      {
+        "id": "18673",
+        "name": "YOUCHI"
+      },
+      {
+        "id": "12165",
+        "name": "Yuandi"
+      },
+      {
+        "id": "26864",
+        "name": "YUWENFA"
+      },
+      {
+        "id": "287",
+        "name": "YXC Crystal Oscillators"
+      },
+      {
+        "id": "12475",
+        "name": "ZE"
+      },
+      {
+        "id": "12455",
+        "name": "Zetta"
+      },
+      {
+        "id": "16617",
+        "name": "ZGWD"
+      },
+      {
+        "id": "12369",
+        "name": "Zhaoqing Ruilong Elec."
+      },
+      {
+        "id": "825",
+        "name": "ZHHXDZ"
+      },
+      {
+        "id": "15966",
+        "name": "Zhongdi"
+      },
+      {
+        "id": "25253",
+        "name": "Zhongke Wireless"
+      },
+      {
+        "id": "934",
+        "name": "ZHONGKEWEI"
+      },
+      {
+        "id": "13188",
+        "name": "ZHOURI"
+      },
+      {
+        "id": "13164",
+        "name": "ZHT"
+      },
+      {
+        "id": "18366",
+        "name": "zoomdo electronics"
+      },
+      {
+        "id": "13163",
+        "name": "ZYMICRO"
+      },
+      {
+        "id": "15499",
+        "name": "Zynalog"
+      }
+    ]
+  },
+  "ok": true
+}

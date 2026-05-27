@@ -1,0 +1,143 @@
+{
+  "code": 200,
+  "msg": null,
+  "result": {
+    "brandHomeVO": null,
+    "wmCatalogVOS": null,
+    "brandVOS": [
+      {
+        "brandId": 12773,
+        "brandNameEn": "ADVANTECH",
+        "productNum": 5
+      },
+      {
+        "brandId": 296,
+        "brandNameEn": "DIODES",
+        "productNum": 2
+      },
+      {
+        "brandId": 100,
+        "brandNameEn": "TI",
+        "productNum": 1
+      }
+    ],
+    "catalogVOS": [
+      {
+        "catalogId": 17,
+        "parentId": 1,
+        "parentName": null,
+        "catalogName": null,
+        "catalogNameEn": "Integrated Circuits (ICs)",
+        "childCatelogs": [
+          {
+            "catalogId": 259,
+            "parentId": 17,
+            "parentName": "Integrated Circuits (ICs)",
+            "catalogName": null,
+            "catalogNameEn": "Interface",
+            "childCatelogs": [
+              {
+                "catalogId": 960,
+                "parentId": 259,
+                "parentName": "Interface",
+                "catalogName": null,
+                "catalogNameEn": "Signal Buffers, Repeaters, Splitters",
+                "childCatelogs": [],
+                "productNum": 3,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": true
+              }
+            ],
+            "productNum": 3,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": false
+          }
+        ],
+        "productNum": 3,
+        "relationProductImage": null,
+        "level": 1,
+        "isLeaf": false
+      },
+      {
+        "catalogId": 28,
+        "parentId": 1,
+        "parentName": null,
+        "catalogName": null,
+        "catalogNameEn": "Optoelectronics",
+        "childCatelogs": [
+          {
+            "catalogId": 405,
+            "parentId": 28,
+            "parentName": "Optoelectronics",
+            "catalogName": null,
+            "catalogNameEn": "LCD, OLED, Graphic",
+            "childCatelogs": [],
+            "productNum": 5,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": true
+          }
+        ],
+        "productNum": 5,
+        "relationProductImage": null,
+        "level": 1,
+        "isLeaf": false
+      }
+    ],
+    "productSearchResultVO": null,
+    "productTotalPage": null,
+    "isToDetail": null,
+    "isToBrand": null,
+    "isToCategory": false,
+    "tipProductDetailUrlVO": null,
+    "brandUrlMap": null,
+    "searchEngineProcess": {
+      "preprocessedContent": "Displayport",
+      "judgeProcess": "displayport->普通参数\r\n",
+      "isNormal": null,
+      "searchValidWord": "displayport",
+      "searchValidWordLight": null,
+      "hasModelSuggest": null,
+      "againJudgeHasResult": null,
+      "hasReplaceKeyword": null,
+      "judgeSuccessType": [
+        "PRODUCT_PARAM"
+      ],
+      "mappingCodeSet": null
+    },
+    "scene": "FULL_MATCH",
+    "totalCount": 8,
+    "exactMatchResult": null,
+    "topResults": [
+      {
+        "catalogId": 960,
+        "catalogNameEn": "Signal Buffers, Repeaters, Splitters",
+        "parentId": 259,
+        "parentName": "Interface",
+        "level": 3,
+        "productNum": 3,
+        "hasExactMatch": null,
+        "childCatalogs": [],
+        "rootCatalogId": 17,
+        "rootCatalogName": "Integrated Circuits (ICs)",
+        "relationProductImage": null
+      },
+      {
+        "catalogId": 405,
+        "catalogNameEn": "LCD, OLED, Graphic",
+        "parentId": 28,
+        "parentName": "Optoelectronics",
+        "level": 2,
+        "productNum": 5,
+        "hasExactMatch": null,
+        "childCatalogs": [],
+        "rootCatalogId": 28,
+        "rootCatalogName": "Optoelectronics",
+        "relationProductImage": "https://assets.lcsc.com/images/lcsc/900x900/20221231_Newvisio-QG-2864KSWLG01_C91760_front.jpg"
+      }
+    ]
+  },
+  "ok": true
+}

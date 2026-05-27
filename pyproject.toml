@@ -1,0 +1,71 @@
+[project]
+name = "lcsc"
+version = "0.1.0"
+description = "Unofficial Python client for LCSC Electronics search/product/datasheet APIs"
+readme = "README.md"
+requires-python = ">=3.13"
+license = { file = "LICENSE" }
+authors = [{ name = "Yosei Ushida" }]
+keywords = ["lcsc", "electronics", "components", "datasheet", "bom"]
+dependencies = [
+    "httpx>=0.28.1",
+    "pydantic>=2.13.4",
+    "rich>=15.0.0",
+    "typer>=0.26.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+    "pytest-cov>=7.1.0",
+    "respx>=0.23.1",
+]
+
+[project.scripts]
+lcsc = "lcsc.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["lcsc"]
+
+# ---------------------------------------------------------------------------
+# pytest
+# ---------------------------------------------------------------------------
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+addopts = [
+    "-ra",
+    "--strict-markers",
+    "--strict-config",
+    "--import-mode=importlib",
+]
+markers = [
+    "live: tests requiring LCSC_LIVE_TEST=1 (real network access; default skipped)",
+]
+# デフォルトでは live マーカーを除外 (ローカル fast loop と CI で同じ動作)
+# 走らせるには `LCSC_LIVE_TEST=1 pytest -m "live or not live"` または明示的に `tests/live`
+filterwarnings = [
+    "error",
+    "ignore::DeprecationWarning:respx.*",
+]
+
+[tool.coverage.run]
+source = ["lcsc"]
+branch = true
+omit = [
+    "lcsc/__init__.py",
+]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = false
+exclude_lines = [
+    "pragma: no cover",
+    "if TYPE_CHECKING:",
+    "raise NotImplementedError",
+]

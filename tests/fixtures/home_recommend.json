@@ -1,0 +1,157 @@
+{
+  "code": 200,
+  "msg": null,
+  "result": {
+    "grayKeyword": "EPSON",
+    "grayKeywordType": "brand",
+    "grayKeywordId": "220",
+    "adPositionTitle": "Recommended",
+    "adPositionRecommendMap": {
+      "bottom": [
+        {
+          "id": "100",
+          "name": "TI",
+          "type": "brand"
+        },
+        {
+          "id": "199",
+          "name": "Infineon/CYPRESS",
+          "type": "brand"
+        },
+        {
+          "id": "877",
+          "name": "ESPRESSIF",
+          "type": "brand"
+        },
+        {
+          "id": "89",
+          "name": "NXP",
+          "type": "brand"
+        },
+        {
+          "id": "853",
+          "name": "JST",
+          "type": "brand"
+        },
+        {
+          "id": "63",
+          "name": "FH",
+          "type": "brand"
+        },
+        {
+          "id": "413",
+          "name": "OMRON",
+          "type": "brand"
+        },
+        {
+          "id": "439",
+          "name": "TDK InvenSense",
+          "type": "brand"
+        },
+        {
+          "id": "350",
+          "name": "MaxLinear",
+          "type": "brand"
+        }
+      ],
+      "dropdown": [
+        {
+          "id": "263",
+          "name": "Power Management (PMIC)",
+          "type": "catalog"
+        },
+        {
+          "id": "495",
+          "name": "Capacitors",
+          "type": "catalog"
+        },
+        {
+          "id": "170",
+          "name": "Rectangular Connectors",
+          "type": "catalog"
+        },
+        {
+          "id": "501",
+          "name": "Resistors",
+          "type": "catalog"
+        },
+        {
+          "id": "258",
+          "name": "Embedded",
+          "type": "catalog"
+        },
+        {
+          "id": "259",
+          "name": "Interface",
+          "type": "catalog"
+        },
+        {
+          "id": "185",
+          "name": "Diodes",
+          "type": "catalog"
+        },
+        {
+          "id": "28",
+          "name": "Optoelectronics",
+          "type": "catalog"
+        },
+        {
+          "id": "38",
+          "name": "Switches",
+          "type": "catalog"
+        },
+        {
+          "id": "35",
+          "name": "RF and Wireless",
+          "type": "catalog"
+        },
+        {
+          "id": "498",
+          "name": "Inductors, Coils, Chokes",
+          "type": "catalog"
+        },
+        {
+          "id": "260",
+          "name": "Linear",
+          "type": "catalog"
+        },
+        {
+          "id": "130",
+          "name": "Transient Voltage Suppressors (TVS)",
+          "type": "catalog"
+        },
+        {
+          "id": "178",
+          "name": "USB, DVI, HDMI Connectors",
+          "type": "catalog"
+        },
+        {
+          "id": "174",
+          "name": "Terminal Blocks",
+          "type": "catalog"
+        },
+        {
+          "id": "8",
+          "name": "Circuit Protection",
+          "type": "catalog"
+        },
+        {
+          "id": "496",
+          "name": "Crystals, Oscillators, Resonators",
+          "type": "catalog"
+        },
+        {
+          "id": "262",
+          "name": "Memory",
+          "type": "catalog"
+        }
+      ]
+    },
+    "isDealsOpen": true,
+    "dealsFrontName": "AMD/XILINX",
+    "isDiscount": true,
+    "isHot": true,
+    "isFlashSale": true
+  },
+  "ok": true
+}

@@ -1,0 +1,46 @@
+name: Live API
+
+# 実 LCSC API を叩くインテグレーションテスト。
+# - 毎日 1 回 (UTC 03:00 = JST 12:00) でスケジュール実行してスキーマドリフトを早期検知
+# - workflow_dispatch で手動実行も可
+# - PR/通常 push では走らせない (外部 API への余計な負荷とレートリスクを避ける)
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: live
+  cancel-in-progress: false
+
+jobs:
+  live:
+    name: Live LCSC API
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v3
+        with:
+          enable-cache: true
+
+      - name: Set up Python
+        run: uv python install 3.13
+
+      - name: Install dependencies
+        run: uv sync --all-extras --dev
+
+      - name: Run live tests
+        env:
+          LCSC_LIVE_TEST: "1"
+        run: uv run pytest tests/live -v --maxfail=5
+
+      - name: Notify on failure
+        if: failure() && github.event_name == 'schedule'
+        run: |
+          echo "::warning::Live tests failed. LCSC API schema may have drifted."

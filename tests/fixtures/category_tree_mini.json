@@ -1,0 +1,327 @@
+{
+  "code": 200,
+  "msg": null,
+  "ok": true,
+  "result": [
+    {
+      "categoryId": 2,
+      "categoryNameEn": "Adhesives & Sealants",
+      "categoryNameCn": "粘合剂与密封剂",
+      "enCategoryCode": "0001",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 3,
+      "categoryNameEn": "Audio Products",
+      "categoryNameCn": "音频产品",
+      "enCategoryCode": "0002",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 4,
+      "categoryNameEn": "Battery",
+      "categoryNameCn": "电池",
+      "enCategoryCode": "0003",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 5,
+      "categoryNameEn": "Cable Assemblies",
+      "categoryNameCn": "电缆配套组件",
+      "enCategoryCode": "0004",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 6,
+      "categoryNameEn": "Cables, Wires",
+      "categoryNameCn": "线材",
+      "enCategoryCode": "0005",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 7,
+      "categoryNameEn": "Cables, Wires - Management",
+      "categoryNameCn": "线材管理",
+      "enCategoryCode": "0006",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 8,
+      "categoryNameEn": "Circuit Protection",
+      "categoryNameCn": "线路保护",
+      "enCategoryCode": "0007",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 9,
+      "categoryNameEn": "Cleaning & Janitorial",
+      "categoryNameCn": "清洁与维护",
+      "enCategoryCode": "0008",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 10,
+      "categoryNameEn": "Connectors, Interconnects",
+      "categoryNameCn": "连接器，互连件",
+      "enCategoryCode": "0009",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 11,
+      "categoryNameEn": "Development Boards, Kits, Programmers",
+      "categoryNameCn": "开发板、套件、编程器",
+      "enCategoryCode": "0010",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 12,
+      "categoryNameEn": "Discrete Semiconductors",
+      "categoryNameCn": "分立半导体器件",
+      "enCategoryCode": "0011",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 13,
+      "categoryNameEn": "Embedded Computers",
+      "categoryNameCn": "嵌入式计算机",
+      "enCategoryCode": "0012",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 14,
+      "categoryNameEn": "Fans, Thermal Management, HVAC",
+      "categoryNameCn": "风扇，热管理，暖通空调",
+      "enCategoryCode": "0013",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 15,
+      "categoryNameEn": "Hardware, Fasteners, Accessories",
+      "categoryNameCn": "五金件，紧固件，配件",
+      "enCategoryCode": "0014",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 16,
+      "categoryNameEn": "Industrial Automation and Controls",
+      "categoryNameCn": "工业自动化与控制",
+      "enCategoryCode": "0015",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 17,
+      "categoryNameEn": "Integrated Circuits (ICs)",
+      "categoryNameCn": "集成电路（ICs）",
+      "enCategoryCode": "0016",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 18,
+      "categoryNameEn": "Isolators",
+      "categoryNameCn": "隔离器",
+      "enCategoryCode": "0017",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 19,
+      "categoryNameEn": "Lab Supplies",
+      "categoryNameCn": "实验室用品",
+      "enCategoryCode": "0018",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 20,
+      "categoryNameEn": "Lighting",
+      "categoryNameCn": "照明",
+      "enCategoryCode": "0019",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 21,
+      "categoryNameEn": "Material Handling",
+      "categoryNameCn": "物料搬运",
+      "enCategoryCode": "0020",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 22,
+      "categoryNameEn": "Maker/DIY, Educational",
+      "categoryNameCn": "制作/DIY，教育",
+      "enCategoryCode": "0021",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 23,
+      "categoryNameEn": "Measuring & Inspecting",
+      "categoryNameCn": "测量与检测",
+      "enCategoryCode": "0022",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 24,
+      "categoryNameEn": "Motors, Actuators, Solenoids and Drivers",
+      "categoryNameCn": "电机、执行器、电磁阀和驱动器",
+      "enCategoryCode": "0023",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 25,
+      "categoryNameEn": "Networking Solutions",
+      "categoryNameCn": "网络解决方案",
+      "enCategoryCode": "0024",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 26,
+      "categoryNameEn": "Optical Inspection Equipment",
+      "categoryNameCn": "光学检测设备",
+      "enCategoryCode": "0025",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 27,
+      "categoryNameEn": "Optics",
+      "categoryNameCn": "光学",
+      "enCategoryCode": "0026",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 28,
+      "categoryNameEn": "Optoelectronics",
+      "categoryNameCn": "光电学",
+      "enCategoryCode": "0027",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 29,
+      "categoryNameEn": "Office Supplies",
+      "categoryNameCn": "办公用品",
+      "enCategoryCode": "0028",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 30,
+      "categoryNameEn": "Passives",
+      "categoryNameCn": "无源器件",
+      "enCategoryCode": "0029",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 32,
+      "categoryNameEn": "Power Supplies",
+      "categoryNameCn": "电源",
+      "enCategoryCode": "0031",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 34,
+      "categoryNameEn": "Relays",
+      "categoryNameCn": "继电器",
+      "enCategoryCode": "0033",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 35,
+      "categoryNameEn": "RF and Wireless",
+      "categoryNameCn": "射频和无线",
+      "enCategoryCode": "0034",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 36,
+      "categoryNameEn": "Safety & Security",
+      "categoryNameCn": "安全与安保",
+      "enCategoryCode": "0035",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 37,
+      "categoryNameEn": "Sensors, Transducers",
+      "categoryNameCn": "传感器、换能器",
+      "enCategoryCode": "0036",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 38,
+      "categoryNameEn": "Switches",
+      "categoryNameCn": "开关",
+      "enCategoryCode": "0037",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 39,
+      "categoryNameEn": "Tools & Consumables",
+      "categoryNameCn": "工具与消耗品",
+      "enCategoryCode": "0038",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 40,
+      "categoryNameEn": "Transformers",
+      "categoryNameCn": "变压器",
+      "enCategoryCode": "0039",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 1347,
+      "categoryNameEn": "Temporary",
+      "categoryNameCn": "临时目录",
+      "enCategoryCode": "0040",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 1357,
+      "categoryNameEn": "Panel printing",
+      "categoryNameCn": "面板打印成品",
+      "enCategoryCode": "0041",
+      "enParentCode": "1",
+      "childrenList": []
+    },
+    {
+      "categoryId": 1362,
+      "categoryNameEn": "Finished Cable Assemblies",
+      "categoryNameCn": "成品线缆组件",
+      "enCategoryCode": "0042",
+      "enParentCode": "1",
+      "childrenList": []
+    }
+  ]
+}

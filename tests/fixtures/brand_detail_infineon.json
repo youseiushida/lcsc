@@ -1,0 +1,850 @@
+{
+  "code": 200,
+  "msg": null,
+  "result": {
+    "brandId": 199,
+    "brandNameEn": "Infineon/CYPRESS",
+    "brandImageUrl": "https://assets.lcsc.com/images/manufacturer/199.jpg",
+    "companyIntroEn": "Cypress Semiconductor - Cypress targets innovative markets growing faster than the overall semiconductor industry, including key segments of the automotive, industrial, home automation and appliances, medical products and consumer electronics businesses. With the help of Digi-Key Electronics, we supply customers with market-leading solutions based on our MCUs, wireless SoCs, memories, analog ICs and USB controllers. Our world-class wireless technology gives us an unparalleled position in the fast-growing Internet of Things, a business that cuts across our conventional markets and gives us a stake in exciting, next-generation segments such as connected and autonomous cars. Click here to see how we can help you turn your problem today into an idea embedded in tomorrow.",
+    "brandLevel": "internation",
+    "isAuthorizedBrand": false,
+    "catalogVOS": [
+      {
+        "catalogId": 11,
+        "parentId": 1,
+        "parentName": null,
+        "catalogName": null,
+        "catalogNameEn": "Development Boards, Kits, Programmers",
+        "childCatelogs": [
+          {
+            "catalogId": 180,
+            "parentId": 11,
+            "parentName": "Development Boards, Kits, Programmers",
+            "catalogName": null,
+            "catalogNameEn": "Evaluation Boards",
+            "childCatelogs": [
+              {
+                "catalogId": 848,
+                "parentId": 180,
+                "parentName": "Evaluation Boards",
+                "catalogName": null,
+                "catalogNameEn": "Embedded MCU, DSP Evaluation Boards",
+                "childCatelogs": null,
+                "productNum": 15,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 849,
+                "parentId": 180,
+                "parentName": "Evaluation Boards",
+                "catalogName": null,
+                "catalogNameEn": "Evaluation and Demonstration Boards and Kits",
+                "childCatelogs": null,
+                "productNum": 8,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              }
+            ],
+            "productNum": 23,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          },
+          {
+            "catalogId": 181,
+            "parentId": 11,
+            "parentName": "Development Boards, Kits, Programmers",
+            "catalogName": null,
+            "catalogNameEn": "Programmers, Emulators, and Debuggers",
+            "childCatelogs": [],
+            "productNum": 1,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          }
+        ],
+        "productNum": 24,
+        "relationProductImage": null,
+        "level": 1,
+        "isLeaf": null
+      },
+      {
+        "catalogId": 17,
+        "parentId": 1,
+        "parentName": null,
+        "catalogName": null,
+        "catalogNameEn": "Integrated Circuits (ICs)",
+        "childCatelogs": [
+          {
+            "catalogId": 256,
+            "parentId": 17,
+            "parentName": "Integrated Circuits (ICs)",
+            "catalogName": null,
+            "catalogNameEn": "Clock/Timing",
+            "childCatelogs": [
+              {
+                "catalogId": 923,
+                "parentId": 256,
+                "parentName": "Clock/Timing",
+                "catalogName": null,
+                "catalogNameEn": "Application Specific Clock/Timing",
+                "childCatelogs": null,
+                "productNum": 16,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 924,
+                "parentId": 256,
+                "parentName": "Clock/Timing",
+                "catalogName": null,
+                "catalogNameEn": "Clock Buffers, Drivers",
+                "childCatelogs": null,
+                "productNum": 140,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 925,
+                "parentId": 256,
+                "parentName": "Clock/Timing",
+                "catalogName": null,
+                "catalogNameEn": "Clock Generators, PLLs, Frequency Synthesizers",
+                "childCatelogs": null,
+                "productNum": 810,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 928,
+                "parentId": 256,
+                "parentName": "Clock/Timing",
+                "catalogName": null,
+                "catalogNameEn": "Programmable Timers and Oscillators",
+                "childCatelogs": null,
+                "productNum": 24,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              }
+            ],
+            "productNum": 990,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          },
+          {
+            "catalogId": 257,
+            "parentId": 17,
+            "parentName": "Integrated Circuits (ICs)",
+            "catalogName": null,
+            "catalogNameEn": "Data Acquisition",
+            "childCatelogs": [
+              {
+                "catalogId": 935,
+                "parentId": 257,
+                "parentName": "Data Acquisition",
+                "catalogName": null,
+                "catalogNameEn": "Touch Screen Controllers",
+                "childCatelogs": null,
+                "productNum": 17,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              }
+            ],
+            "productNum": 17,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          },
+          {
+            "catalogId": 258,
+            "parentId": 17,
+            "parentName": "Integrated Circuits (ICs)",
+            "catalogName": null,
+            "catalogNameEn": "Embedded",
+            "childCatelogs": [
+              {
+                "catalogId": 936,
+                "parentId": 258,
+                "parentName": "Embedded",
+                "catalogName": null,
+                "catalogNameEn": "Application Specific Microcontrollers",
+                "childCatelogs": null,
+                "productNum": 80,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 937,
+                "parentId": 258,
+                "parentName": "Embedded",
+                "catalogName": null,
+                "catalogNameEn": "CPLDs (Complex Programmable Logic Devices)",
+                "childCatelogs": null,
+                "productNum": 13,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 938,
+                "parentId": 258,
+                "parentName": "Embedded",
+                "catalogName": null,
+                "catalogNameEn": "DSP (Digital Signal Processors)",
+                "childCatelogs": null,
+                "productNum": 2,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 939,
+                "parentId": 258,
+                "parentName": "Embedded",
+                "catalogName": null,
+                "catalogNameEn": "FPGAs (Field Programmable Gate Array)",
+                "childCatelogs": null,
+                "productNum": 24,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 941,
+                "parentId": 258,
+                "parentName": "Embedded",
+                "catalogName": null,
+                "catalogNameEn": "Microcontrollers",
+                "childCatelogs": null,
+                "productNum": 4996,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 944,
+                "parentId": 258,
+                "parentName": "Embedded",
+                "catalogName": null,
+                "catalogNameEn": "PLDs (Programmable Logic Device)",
+                "childCatelogs": null,
+                "productNum": 21,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              }
+            ],
+            "productNum": 5136,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          },
+          {
+            "catalogId": 259,
+            "parentId": 17,
+            "parentName": "Integrated Circuits (ICs)",
+            "catalogName": null,
+            "catalogNameEn": "Interface",
+            "childCatelogs": [
+              {
+                "catalogId": 951,
+                "parentId": 259,
+                "parentName": "Interface",
+                "catalogName": null,
+                "catalogNameEn": "Drivers, Receivers, Transceivers",
+                "childCatelogs": null,
+                "productNum": 23,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 954,
+                "parentId": 259,
+                "parentName": "Interface",
+                "catalogName": null,
+                "catalogNameEn": "I/O Expanders",
+                "childCatelogs": null,
+                "productNum": 5,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 949,
+                "parentId": 259,
+                "parentName": "Interface",
+                "catalogName": null,
+                "catalogNameEn": "Interface Controllers",
+                "childCatelogs": null,
+                "productNum": 182,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 955,
+                "parentId": 259,
+                "parentName": "Interface",
+                "catalogName": null,
+                "catalogNameEn": "Modems - ICs and Modules",
+                "childCatelogs": null,
+                "productNum": 1,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 958,
+                "parentId": 259,
+                "parentName": "Interface",
+                "catalogName": null,
+                "catalogNameEn": "Sensor, Capacitive Touch",
+                "childCatelogs": null,
+                "productNum": 40,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 959,
+                "parentId": 259,
+                "parentName": "Interface",
+                "catalogName": null,
+                "catalogNameEn": "Serializers, Deserializers",
+                "childCatelogs": null,
+                "productNum": 4,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 962,
+                "parentId": 259,
+                "parentName": "Interface",
+                "catalogName": null,
+                "catalogNameEn": "Specialized",
+                "childCatelogs": null,
+                "productNum": 242,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 963,
+                "parentId": 259,
+                "parentName": "Interface",
+                "catalogName": null,
+                "catalogNameEn": "Telecom",
+                "childCatelogs": null,
+                "productNum": 12,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              }
+            ],
+            "productNum": 509,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          },
+          {
+            "catalogId": 260,
+            "parentId": 17,
+            "parentName": "Integrated Circuits (ICs)",
+            "catalogName": null,
+            "catalogNameEn": "Linear",
+            "childCatelogs": [
+              {
+                "catalogId": 968,
+                "parentId": 260,
+                "parentName": "Linear",
+                "catalogName": null,
+                "catalogNameEn": "Linear Comparators",
+                "childCatelogs": null,
+                "productNum": 2,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              }
+            ],
+            "productNum": 2,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          },
+          {
+            "catalogId": 261,
+            "parentId": 17,
+            "parentName": "Integrated Circuits (ICs)",
+            "catalogName": null,
+            "catalogNameEn": "Logic",
+            "childCatelogs": [
+              {
+                "catalogId": 970,
+                "parentId": 261,
+                "parentName": "Logic",
+                "catalogName": null,
+                "catalogNameEn": "Buffers, Drivers, Receivers, Transceivers",
+                "childCatelogs": null,
+                "productNum": 61,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 972,
+                "parentId": 261,
+                "parentName": "Logic",
+                "catalogName": null,
+                "catalogNameEn": "Counters, Dividers",
+                "childCatelogs": null,
+                "productNum": 1,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 973,
+                "parentId": 261,
+                "parentName": "Logic",
+                "catalogName": null,
+                "catalogNameEn": "FIFOs Memory",
+                "childCatelogs": null,
+                "productNum": 174,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 974,
+                "parentId": 261,
+                "parentName": "Logic",
+                "catalogName": null,
+                "catalogNameEn": "Flip Flops",
+                "childCatelogs": null,
+                "productNum": 20,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 975,
+                "parentId": 261,
+                "parentName": "Logic",
+                "catalogName": null,
+                "catalogNameEn": "Gates and Inverters",
+                "childCatelogs": null,
+                "productNum": 3,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 977,
+                "parentId": 261,
+                "parentName": "Logic",
+                "catalogName": null,
+                "catalogNameEn": "Latches",
+                "childCatelogs": null,
+                "productNum": 10,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 979,
+                "parentId": 261,
+                "parentName": "Logic",
+                "catalogName": null,
+                "catalogNameEn": "Parity Generators and Checkers",
+                "childCatelogs": null,
+                "productNum": 3,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 980,
+                "parentId": 261,
+                "parentName": "Logic",
+                "catalogName": null,
+                "catalogNameEn": "Shift Registers",
+                "childCatelogs": null,
+                "productNum": 2,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 981,
+                "parentId": 261,
+                "parentName": "Logic",
+                "catalogName": null,
+                "catalogNameEn": "Signal Switches, Multiplexers, Decoders",
+                "childCatelogs": null,
+                "productNum": 6,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 982,
+                "parentId": 261,
+                "parentName": "Logic",
+                "catalogName": null,
+                "catalogNameEn": "Specialty Logic",
+                "childCatelogs": null,
+                "productNum": 6,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 984,
+                "parentId": 261,
+                "parentName": "Logic",
+                "catalogName": null,
+                "catalogNameEn": "Universal Bus Functions",
+                "childCatelogs": null,
+                "productNum": 3,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              }
+            ],
+            "productNum": 289,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          },
+          {
+            "catalogId": 262,
+            "parentId": 17,
+            "parentName": "Integrated Circuits (ICs)",
+            "catalogName": null,
+            "catalogNameEn": "Memory",
+            "childCatelogs": [
+              {
+                "catalogId": 1288,
+                "parentId": 262,
+                "parentName": "Memory",
+                "catalogName": null,
+                "catalogNameEn": "Memory (ICs)",
+                "childCatelogs": null,
+                "productNum": 5435,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 992,
+                "parentId": 262,
+                "parentName": "Memory",
+                "catalogName": null,
+                "catalogNameEn": "Memory Controllers",
+                "childCatelogs": null,
+                "productNum": 3,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              }
+            ],
+            "productNum": 5438,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          },
+          {
+            "catalogId": 263,
+            "parentId": 17,
+            "parentName": "Integrated Circuits (ICs)",
+            "catalogName": null,
+            "catalogNameEn": "Power Management (PMIC)",
+            "childCatelogs": [
+              {
+                "catalogId": 1003,
+                "parentId": 263,
+                "parentName": "Power Management (PMIC)",
+                "catalogName": null,
+                "catalogNameEn": "AC DC Converters, Offline Switchers",
+                "childCatelogs": null,
+                "productNum": 2,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 1011,
+                "parentId": 263,
+                "parentName": "Power Management (PMIC)",
+                "catalogName": null,
+                "catalogNameEn": "Gate Drivers",
+                "childCatelogs": null,
+                "productNum": 1,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 1014,
+                "parentId": 263,
+                "parentName": "Power Management (PMIC)",
+                "catalogName": null,
+                "catalogNameEn": "LED Drivers ICs",
+                "childCatelogs": null,
+                "productNum": 6,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 1016,
+                "parentId": 263,
+                "parentName": "Power Management (PMIC)",
+                "catalogName": null,
+                "catalogNameEn": "Motor Drivers, Controllers",
+                "childCatelogs": null,
+                "productNum": 1,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 1020,
+                "parentId": 263,
+                "parentName": "Power Management (PMIC)",
+                "catalogName": null,
+                "catalogNameEn": "Power Management - Specialized",
+                "childCatelogs": null,
+                "productNum": 9,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 1029,
+                "parentId": 263,
+                "parentName": "Power Management (PMIC)",
+                "catalogName": null,
+                "catalogNameEn": "Voltage Regulators - DC DC Switching Regulators",
+                "childCatelogs": null,
+                "productNum": 35,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              }
+            ],
+            "productNum": 54,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          },
+          {
+            "catalogId": 264,
+            "parentId": 17,
+            "parentName": "Integrated Circuits (ICs)",
+            "catalogName": null,
+            "catalogNameEn": "Specialized ICs",
+            "childCatelogs": [],
+            "productNum": 17,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          }
+        ],
+        "productNum": 12452,
+        "relationProductImage": null,
+        "level": 1,
+        "isLeaf": null
+      },
+      {
+        "catalogId": 29,
+        "parentId": 1,
+        "parentName": null,
+        "catalogName": null,
+        "catalogNameEn": "Office Supplies",
+        "childCatelogs": [
+          {
+            "catalogId": 462,
+            "parentId": 29,
+            "parentName": "Office Supplies",
+            "catalogName": null,
+            "catalogNameEn": "Storage Products",
+            "childCatelogs": [
+              {
+                "catalogId": 1105,
+                "parentId": 462,
+                "parentName": "Storage Products",
+                "catalogName": null,
+                "catalogNameEn": "Specialized Memory Products",
+                "childCatelogs": null,
+                "productNum": 1,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              }
+            ],
+            "productNum": 1,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          }
+        ],
+        "productNum": 1,
+        "relationProductImage": null,
+        "level": 1,
+        "isLeaf": null
+      },
+      {
+        "catalogId": 30,
+        "parentId": 1,
+        "parentName": null,
+        "catalogName": null,
+        "catalogNameEn": "Passives",
+        "childCatelogs": [
+          {
+            "catalogId": 496,
+            "parentId": 30,
+            "parentName": "Passives",
+            "catalogName": null,
+            "catalogNameEn": "Crystals, Oscillators, Resonators",
+            "childCatelogs": [
+              {
+                "catalogId": 1157,
+                "parentId": 496,
+                "parentName": "Crystals, Oscillators, Resonators",
+                "catalogName": null,
+                "catalogNameEn": "Oscillators",
+                "childCatelogs": null,
+                "productNum": 864,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              }
+            ],
+            "productNum": 864,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          }
+        ],
+        "productNum": 864,
+        "relationProductImage": null,
+        "level": 1,
+        "isLeaf": null
+      },
+      {
+        "catalogId": 35,
+        "parentId": 1,
+        "parentName": null,
+        "catalogName": null,
+        "catalogNameEn": "RF and Wireless",
+        "childCatelogs": [
+          {
+            "catalogId": 551,
+            "parentId": 35,
+            "parentName": "RF and Wireless",
+            "catalogName": null,
+            "catalogNameEn": "RF Modulators",
+            "childCatelogs": [],
+            "productNum": 1,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          },
+          {
+            "catalogId": 559,
+            "parentId": 35,
+            "parentName": "RF and Wireless",
+            "catalogName": null,
+            "catalogNameEn": "RF Transceiver ICs",
+            "childCatelogs": [],
+            "productNum": 109,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          },
+          {
+            "catalogId": 560,
+            "parentId": 35,
+            "parentName": "RF and Wireless",
+            "catalogName": null,
+            "catalogNameEn": "RF Transceiver Modules and Modems",
+            "childCatelogs": [],
+            "productNum": 26,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          },
+          {
+            "catalogId": 568,
+            "parentId": 35,
+            "parentName": "RF and Wireless",
+            "catalogName": null,
+            "catalogNameEn": "RFID, RF Access, Monitoring ICs",
+            "childCatelogs": [],
+            "productNum": 4,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          }
+        ],
+        "productNum": 140,
+        "relationProductImage": null,
+        "level": 1,
+        "isLeaf": null
+      },
+      {
+        "catalogId": 37,
+        "parentId": 1,
+        "parentName": null,
+        "catalogName": null,
+        "catalogNameEn": "Sensors, Transducers",
+        "childCatelogs": [
+          {
+            "catalogId": 612,
+            "parentId": 37,
+            "parentName": "Sensors, Transducers",
+            "catalogName": null,
+            "catalogNameEn": "Optical Sensors",
+            "childCatelogs": [
+              {
+                "catalogId": 1256,
+                "parentId": 612,
+                "parentName": "Optical Sensors",
+                "catalogName": null,
+                "catalogNameEn": "Ambient Light, IR, UV Sensors",
+                "childCatelogs": null,
+                "productNum": 1,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              }
+            ],
+            "productNum": 1,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          }
+        ],
+        "productNum": 1,
+        "relationProductImage": null,
+        "level": 1,
+        "isLeaf": null
+      }
+    ],
+    "isAsianBrand": null
+  },
+  "ok": true
+}

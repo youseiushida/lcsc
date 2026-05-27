@@ -1,0 +1,22 @@
+{
+  "code": 200,
+  "msg": null,
+  "result": [
+    {
+      "type": "MPN",
+      "resultList": [
+        {
+          "key": "CYPD3120-40LQXI",
+          "value": "CYPD3120-40LQXI",
+          "highlight": "<em>CYPD3120</em>-40LQXI"
+        },
+        {
+          "key": "CYPD3120-40LQXIT",
+          "value": "CYPD3120-40LQXIT",
+          "highlight": "<em>CYPD3120</em>-40LQXIT"
+        }
+      ]
+    }
+  ],
+  "ok": true
+}

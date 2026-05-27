@@ -1,0 +1,42 @@
+{
+  "code": 200,
+  "msg": null,
+  "result": [
+    {
+      "type": "Manufacturer",
+      "resultList": [
+        {
+          "key": "YAGEO",
+          "value": "YAGEO",
+          "highlight": "<em>YAGEO</em>"
+        },
+        {
+          "key": "Yageo Nexensos",
+          "value": "Yageo Nexensos",
+          "highlight": "<em>Yageo</em> Nexensos"
+        }
+      ]
+    },
+    {
+      "type": "Query",
+      "resultList": [
+        {
+          "key": "YAGEO RC0603FR-0710KL",
+          "value": "YAGEO RC0603FR-0710KL",
+          "highlight": "<em>YAGEO</em> RC0603FR-0710KL"
+        },
+        {
+          "key": "YAGEO RC0603FR-0747KL",
+          "value": "YAGEO RC0603FR-0747KL",
+          "highlight": "<em>YAGEO</em> RC0603FR-0747KL"
+        },
+        {
+          "key": "YAGEO CC0603KRX5R8BB105",
+          "value": "YAGEO CC0603KRX5R8BB105",
+          "highlight": "<em>YAGEO</em> CC0603KRX5R8BB105"
+        }
+      ]
+    }
+  ],
+  "ok": true
+}

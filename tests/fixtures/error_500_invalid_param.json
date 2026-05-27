@@ -1,0 +1,6 @@
+{
+  "code": 500,
+  "msg": "Invalid request param.",
+  "result": null,
+  "ok": false
+}

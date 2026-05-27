@@ -1,0 +1,52 @@
+{
+  "code": 200,
+  "msg": null,
+  "result": [
+    {
+      "type": "Category",
+      "resultList": [
+        {
+          "key": "Display Drivers",
+          "value": "Integrated Circuits (ICs)|Power Management (PMIC)|Display Drivers",
+          "highlight": "<em>Displ</em>ay Drivers"
+        },
+        {
+          "key": "Value Display Potentiometers",
+          "value": "Passives|Potentiometers, Variable Resistors|Value Display Potentiometers",
+          "highlight": "Value <em>Displ</em>ay Potentiometers"
+        },
+        {
+          "key": "Display Backlights",
+          "value": "Optoelectronics|Display Backlights",
+          "highlight": "<em>Displ</em>ay Backlights"
+        }
+      ]
+    },
+    {
+      "type": "Manufacturer",
+      "resultList": [
+        {
+          "key": "Displaytech",
+          "value": "Displaytech",
+          "highlight": "<em>Displ</em>aytech"
+        },
+        {
+          "key": "AZ Displays",
+          "value": "AZ Displays",
+          "highlight": "AZ <em>Displ</em>ays"
+        }
+      ]
+    },
+    {
+      "type": "Query",
+      "resultList": [
+        {
+          "key": "DISPLAY",
+          "value": "DISPLAY",
+          "highlight": "<em>DISPL</em>AY"
+        }
+      ]
+    }
+  ],
+  "ok": true
+}

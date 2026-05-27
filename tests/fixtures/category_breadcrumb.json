@@ -1,0 +1,277 @@
+{
+  "code": 200,
+  "msg": null,
+  "result": [
+    {
+      "categoryId": "308",
+      "categoryNameEn": "Resistors",
+      "categoryNameCn": "电阻"
+    },
+    {
+      "categoryId": "312",
+      "categoryNameEn": "Capacitors",
+      "categoryNameCn": "电容"
+    },
+    {
+      "categoryId": "316",
+      "categoryNameEn": "Inductors, Coils, Chokes",
+      "categoryNameCn": "电感/线圈/变压器"
+    },
+    {
+      "categoryId": "319",
+      "categoryNameEn": "Diodes",
+      "categoryNameCn": "二极管"
+    },
+    {
+      "categoryId": "320",
+      "categoryNameEn": "Transistors/Thyristors",
+      "categoryNameCn": "三极管/MOS管/晶体管"
+    },
+    {
+      "categoryId": "348",
+      "categoryNameEn": "Crystals, Oscillators, Resonators",
+      "categoryNameCn": "振荡器/谐振器"
+    },
+    {
+      "categoryId": "365",
+      "categoryNameEn": "Connectors",
+      "categoryNameCn": "连接器"
+    },
+    {
+      "categoryId": "380",
+      "categoryNameEn": "Power Management (PMIC)",
+      "categoryNameCn": "电源管理"
+    },
+    {
+      "categoryId": "385",
+      "categoryNameEn": "Audio Products / Vibration Motors",
+      "categoryNameCn": "音频器件/振动马达"
+    },
+    {
+      "categoryId": "395",
+      "categoryNameEn": "Circuit Protection",
+      "categoryNameCn": "TVS/保险丝/板级保护"
+    },
+    {
+      "categoryId": "423",
+      "categoryNameEn": "Switches",
+      "categoryNameCn": "按键/开关"
+    },
+    {
+      "categoryId": "440",
+      "categoryNameEn": "Electronic Tools/Instruments/Consumables",
+      "categoryNameCn": "电子工具/仪器/耗材"
+    },
+    {
+      "categoryId": "450",
+      "categoryNameEn": "Optoelectronics",
+      "categoryNameCn": "光电器件"
+    },
+    {
+      "categoryId": "470",
+      "categoryNameEn": "Embedded Processors & Controllers",
+      "categoryNameCn": "单片机/微控制器"
+    },
+    {
+      "categoryId": "487",
+      "categoryNameEn": "Logic",
+      "categoryNameCn": "逻辑器件"
+    },
+    {
+      "categoryId": "493",
+      "categoryNameEn": "Clock/Timing",
+      "categoryNameCn": "时钟和定时"
+    },
+    {
+      "categoryId": "500",
+      "categoryNameEn": "Memory",
+      "categoryNameCn": "存储器"
+    },
+    {
+      "categoryId": "513",
+      "categoryNameEn": "Sensors",
+      "categoryNameCn": "传感器"
+    },
+    {
+      "categoryId": "515",
+      "categoryNameEn": "Amplifiers/Comparators",
+      "categoryNameCn": "运算放大器/比较器"
+    },
+    {
+      "categoryId": "570",
+      "categoryNameEn": "Instrumentation and meters",
+      "categoryNameCn": "仪器仪表"
+    },
+    {
+      "categoryId": "575",
+      "categoryNameEn": "Interface",
+      "categoryNameCn": "通信接口芯片"
+    },
+    {
+      "categoryId": "582",
+      "categoryNameEn": "LED Drivers",
+      "categoryNameCn": "数码管驱动/LED驱动"
+    },
+    {
+      "categoryId": "601",
+      "categoryNameEn": "Data Acquisition",
+      "categoryNameCn": "ADC/DAC/数据转换"
+    },
+    {
+      "categoryId": "938",
+      "categoryNameEn": "IoT/Communication Modules",
+      "categoryNameCn": "物联网/通信模块"
+    },
+    {
+      "categoryId": "953",
+      "categoryNameEn": "Development Boards & Tools",
+      "categoryNameCn": "开发板/开发工具"
+    },
+    {
+      "categoryId": "986",
+      "categoryNameEn": "RF and Wireless",
+      "categoryNameCn": "射频芯片/天线"
+    },
+    {
+      "categoryId": "10991",
+      "categoryNameEn": "Filters",
+      "categoryNameCn": "磁珠/滤波器/EMI优化"
+    },
+    {
+      "categoryId": "11209",
+      "categoryNameEn": "Labor protection supplies",
+      "categoryNameCn": "劳保用品"
+    },
+    {
+      "categoryId": "11220",
+      "categoryNameEn": "Educational Kits",
+      "categoryNameCn": "功能模块"
+    },
+    {
+      "categoryId": "11232",
+      "categoryNameEn": "Evaluation Boards",
+      "categoryNameCn": "方案验证板"
+    },
+    {
+      "categoryId": "11304",
+      "categoryNameEn": "Relays",
+      "categoryNameCn": "继电器"
+    },
+    {
+      "categoryId": "11315",
+      "categoryNameEn": "Industrial control electrical",
+      "categoryNameCn": "工控电气"
+    },
+    {
+      "categoryId": "11337",
+      "categoryNameEn": "Hardware Fasteners",
+      "categoryNameCn": "五金紧固"
+    },
+    {
+      "categoryId": "11358",
+      "categoryNameEn": "Office Daily Use",
+      "categoryNameCn": "办公日用"
+    },
+    {
+      "categoryId": "11385",
+      "categoryNameEn": "Measuring tools",
+      "categoryNameCn": "量具"
+    },
+    {
+      "categoryId": "11395",
+      "categoryNameEn": "Handling/Packaging/Storage",
+      "categoryNameCn": "搬运/包装/存储"
+    },
+    {
+      "categoryId": "11410",
+      "categoryNameEn": "Cleaning/daily necessities",
+      "categoryNameCn": "清洁/日用品"
+    },
+    {
+      "categoryId": "11432",
+      "categoryNameEn": "Lathes and accessories",
+      "categoryNameCn": "车床及配件"
+    },
+    {
+      "categoryId": "11440",
+      "categoryNameEn": "Pneumatic/hydraulic/valves/pumps",
+      "categoryNameCn": "气动/液压/管阀/泵"
+    },
+    {
+      "categoryId": "11461",
+      "categoryNameEn": "Safety/fire protection",
+      "categoryNameCn": "安全/消防"
+    },
+    {
+      "categoryId": "11475",
+      "categoryNameEn": "Laboratory products",
+      "categoryNameCn": "实验室产品"
+    },
+    {
+      "categoryId": "11497",
+      "categoryNameEn": "Industrial reagents/lubrication/rust removal",
+      "categoryNameCn": "工业试剂/润滑/除锈"
+    },
+    {
+      "categoryId": "11516",
+      "categoryNameEn": "Consumables and auxiliary materials",
+      "categoryNameCn": "耗材辅材"
+    },
+    {
+      "categoryId": "13108",
+      "categoryNameEn": "Wires and cables",
+      "categoryNameCn": "电线电缆"
+    },
+    {
+      "categoryId": "13158",
+      "categoryNameEn": "Building materials / Building hardware",
+      "categoryNameCn": "建筑材料/建筑五金"
+    },
+    {
+      "categoryId": "13433",
+      "categoryNameEn": "Signal Isolation Devices",
+      "categoryNameCn": "信号隔离器件"
+    },
+    {
+      "categoryId": "13434",
+      "categoryNameEn": "Optoisolators",
+      "categoryNameCn": "光耦"
+    },
+    {
+      "categoryId": "13435",
+      "categoryNameEn": "Displays",
+      "categoryNameCn": "显示屏"
+    },
+    {
+      "categoryId": "13436",
+      "categoryNameEn": "Silicon Carbide (SiC) Devices",
+      "categoryNameCn": "碳化硅(SiC)器件"
+    },
+    {
+      "categoryId": "13437",
+      "categoryNameEn": "Gallium Nitride (GaN) Devices",
+      "categoryNameCn": "氮化镓(GaN)器件"
+    },
+    {
+      "categoryId": "13485",
+      "categoryNameEn": "Power Modules",
+      "categoryNameCn": "电源模块"
+    },
+    {
+      "categoryId": "13504",
+      "categoryNameEn": "Motor Driver ICs",
+      "categoryNameCn": "电机驱动芯片"
+    },
+    {
+      "categoryId": "13511",
+      "categoryNameEn": "Magnetic Sensors",
+      "categoryNameCn": "磁传感器"
+    },
+    {
+      "categoryId": "13644",
+      "categoryNameEn": "Terminal",
+      "categoryNameCn": "端子"
+    }
+  ],
+  "ok": true
+}

@@ -1,0 +1,52 @@
+{
+  "code": 200,
+  "msg": null,
+  "result": [
+    {
+      "language": "English",
+      "lang": "en",
+      "wmscstatus": "enable"
+    },
+    {
+      "language": "繁體中文",
+      "lang": "zh-TW",
+      "wmscstatus": "enable"
+    },
+    {
+      "language": "Deutsch",
+      "lang": "de",
+      "wmscstatus": "enable"
+    },
+    {
+      "language": "Italiano",
+      "lang": "it",
+      "wmscstatus": "enable"
+    },
+    {
+      "language": "Français",
+      "lang": "fr",
+      "wmscstatus": "enable"
+    },
+    {
+      "language": "Polski",
+      "lang": "pl",
+      "wmscstatus": "enable"
+    },
+    {
+      "language": "Español",
+      "lang": "es",
+      "wmscstatus": "enable"
+    },
+    {
+      "language": "Português",
+      "lang": "pt",
+      "wmscstatus": "enable"
+    },
+    {
+      "language": "한국어",
+      "lang": "ko",
+      "wmscstatus": "enable"
+    }
+  ],
+  "ok": true
+}

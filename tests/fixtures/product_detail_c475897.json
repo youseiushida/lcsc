@@ -1,0 +1,166 @@
+{
+  "code": 200,
+  "msg": null,
+  "result": {
+    "parentCatalogList": [
+      {
+        "catalogId": 17,
+        "catalogNameEn": "Integrated Circuits (ICs)"
+      },
+      {
+        "catalogId": 259,
+        "catalogNameEn": "Interface"
+      }
+    ],
+    "isCableCategory": false,
+    "productId": 482344,
+    "productCode": "C475897",
+    "productModel": "CYPD3120-40LQXI",
+    "productNameEn": null,
+    "productKeyAttributes": null,
+    "parentCatalogId": 575,
+    "parentCatalogName": "Interface",
+    "catalogId": 949,
+    "catalogName": "Interface Controllers",
+    "brandId": 199,
+    "brandNameEn": "Infineon/CYPRESS",
+    "encapStandard": "QFN-40-EP(6x6)",
+    "split": 1,
+    "productUnit": "Piece",
+    "minPacketUnit": "Tray",
+    "minBuyNumber": 1,
+    "maxBuyNumber": -1,
+    "minPacketNumber": 490,
+    "isEnvironment": true,
+    "allHotLevel": null,
+    "isHot": false,
+    "isPreSale": false,
+    "isReel": false,
+    "reelPrice": 0,
+    "stockNumber": 0,
+    "stockSz": 0,
+    "domesticStockVO": {
+      "total": 0,
+      "shipImmediately": 0,
+      "ship3Days": 0
+    },
+    "overseasStockVO": {
+      "total": 0,
+      "shipImmediately": 0,
+      "ship3Days": 0
+    },
+    "productPriceList": [
+      {
+        "ladder": 1,
+        "productPrice": "5.2607",
+        "usdPrice": 5.2607,
+        "cnyProductPriceList": null,
+        "discountRate": "1",
+        "currencyPrice": 5.2607,
+        "currencySymbol": "$",
+        "isForeignDiscount": null,
+        "ladderLevel": null
+      },
+      {
+        "ladder": 10,
+        "productPrice": "4.0620",
+        "usdPrice": 4.062,
+        "cnyProductPriceList": null,
+        "discountRate": "1",
+        "currencyPrice": 4.062,
+        "currencySymbol": "$",
+        "isForeignDiscount": null,
+        "ladderLevel": null
+      },
+      {
+        "ladder": 30,
+        "productPrice": "3.3309",
+        "usdPrice": 3.3309,
+        "cnyProductPriceList": null,
+        "discountRate": "1",
+        "currencyPrice": 3.3309,
+        "currencySymbol": "$",
+        "isForeignDiscount": null,
+        "ladderLevel": null
+      },
+      {
+        "ladder": 100,
+        "productPrice": "2.7193",
+        "usdPrice": 2.7193,
+        "cnyProductPriceList": null,
+        "discountRate": "1",
+        "currencyPrice": 2.7193,
+        "currencySymbol": "$",
+        "isForeignDiscount": null,
+        "ladderLevel": null
+      }
+    ],
+    "productImages": [
+      "https://assets.lcsc.com/images/lcsc/900x900/20230107_Infineon-Cypress-Semicon-CYPD3120-40LQXI_C475897_front.jpg",
+      "https://assets.lcsc.com/images/lcsc/900x900/20230107_Infineon-Cypress-Semicon-CYPD3120-40LQXI_C475897_back.jpg",
+      "https://assets.lcsc.com/images/lcsc/900x900/20230107_Infineon-Cypress-Semicon-CYPD3120-40LQXI_C475897_blank.jpg"
+    ],
+    "pdfUrl": "https://datasheet.lcsc.com/datasheet/pdf/84794a12d4f4993a790a768670f430d8.pdf?productCode=C475897",
+    "productDescEn": null,
+    "productIntroEn": "QFN-40-EP(6x6) Interface Controllers RoHS",
+    "paramVOList": [
+      {
+        "paramCode": "param_33889",
+        "paramName": "功能特性",
+        "paramNameEn": "Features",
+        "paramValue": "内置时钟发生器;FIFO缓冲;低功耗模式;唤醒功能",
+        "paramValueEn": "Built-in clock generator;FIFO buffer;Low-power mode;Wake-up function",
+        "paramValueEnForSearch": null,
+        "isMain": null,
+        "sortNumber": 1,
+        "sort": 38
+      },
+      {
+        "paramCode": "param_15045_s",
+        "paramName": "工作温度",
+        "paramNameEn": "Operating Temperature",
+        "paramValue": "-40℃~+85℃",
+        "paramValueEn": "-40℃~+85℃",
+        "paramValueEnForSearch": null,
+        "isMain": false,
+        "sortNumber": 1,
+        "sort": 4
+      }
+    ],
+    "wmCatalogId": 949,
+    "wmCatalogNameEn": "Interface Controllers",
+    "productArrange": "Tray",
+    "productWeight": 0.001067,
+    "foreignWeight": 0.0,
+    "isForeignOnsale": true,
+    "isForeignDisplay": true,
+    "isNotOverstock": false,
+    "productCycle": "normal",
+    "isHasBattery": false,
+    "pdfLinkUrl": null,
+    "isShowForeignPrice": true,
+    "isRealPrice": true,
+    "productLadderPrice": null,
+    "ladderDiscountRate": null,
+    "eccn": "EAR99",
+    "currencyType": "USD",
+    "currencySymbol": "$",
+    "title": "Infineon/CYPRESS CYPD3120-40LQXI",
+    "weight": 1.067,
+    "hasThirdPartyStock": false,
+    "flashSaleProductPO": null,
+    "htsMap": {
+      "BR": "85423999",
+      "TARIC": "8542399000",
+      "IN": "85423900",
+      "CN": "8542399000",
+      "MX": "8542.39.99",
+      "CA": "8542390000",
+      "US": "8542390001"
+    },
+    "isAsianBrand": null,
+    "isMro": false,
+    "isInfringement": false
+  },
+  "ok": true
+}

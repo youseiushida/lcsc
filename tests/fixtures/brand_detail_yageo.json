@@ -1,0 +1,583 @@
+{
+  "code": 200,
+  "msg": null,
+  "result": {
+    "brandId": 396,
+    "brandNameEn": "YAGEO",
+    "brandImageUrl": "https://assets.lcsc.com/images/manufacturer/396.jpg",
+    "companyIntroEn": "Yageo offers its complete product portfolio of resistors, capacitors and wireless components targeting at key vertical markets, including automotive, telecommunication, consumer electronics, alternative energy, computers & peripherals. Yageo currently ranks as the world No.1 in chip-resistors, No. 3 in MLCCs, with strong global presence - 21 sales offices, 9 production sites, 8 JIT logistic hubs and 2 R&D centers worldwide.",
+    "brandLevel": "tai",
+    "isAuthorizedBrand": false,
+    "catalogVOS": [
+      {
+        "catalogId": 5,
+        "parentId": 1,
+        "parentName": null,
+        "catalogName": null,
+        "catalogNameEn": "Cable Assemblies",
+        "childCatelogs": [
+          {
+            "catalogId": 72,
+            "parentId": 5,
+            "parentName": "Cable Assemblies",
+            "catalogName": null,
+            "catalogNameEn": "Jumper Wires, Pre-Crimped Leads Assemblies",
+            "childCatelogs": [],
+            "productNum": 1,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          }
+        ],
+        "productNum": 1,
+        "relationProductImage": null,
+        "level": 1,
+        "isLeaf": null
+      },
+      {
+        "catalogId": 8,
+        "parentId": 1,
+        "parentName": null,
+        "catalogName": null,
+        "catalogNameEn": "Circuit Protection",
+        "childCatelogs": [
+          {
+            "catalogId": 125,
+            "parentId": 8,
+            "parentName": "Circuit Protection",
+            "catalogName": null,
+            "catalogNameEn": "Gas Discharge Tube Arresters (GDT)",
+            "childCatelogs": [],
+            "productNum": 13,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          },
+          {
+            "catalogId": 126,
+            "parentId": 8,
+            "parentName": "Circuit Protection",
+            "catalogName": null,
+            "catalogNameEn": "Inrush Current Limiters (ICL)",
+            "childCatelogs": [],
+            "productNum": 7,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          },
+          {
+            "catalogId": 127,
+            "parentId": 8,
+            "parentName": "Circuit Protection",
+            "catalogName": null,
+            "catalogNameEn": "PTC Resettable Fuses",
+            "childCatelogs": [],
+            "productNum": 3,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          },
+          {
+            "catalogId": 130,
+            "parentId": 8,
+            "parentName": "Circuit Protection",
+            "catalogName": null,
+            "catalogNameEn": "Transient Voltage Suppressors (TVS)",
+            "childCatelogs": [
+              {
+                "catalogId": 702,
+                "parentId": 130,
+                "parentName": "Transient Voltage Suppressors (TVS)",
+                "catalogName": null,
+                "catalogNameEn": "TVS Diodes",
+                "childCatelogs": null,
+                "productNum": 475,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              }
+            ],
+            "productNum": 475,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          },
+          {
+            "catalogId": 131,
+            "parentId": 8,
+            "parentName": "Circuit Protection",
+            "catalogName": null,
+            "catalogNameEn": "Varistors, MOVs",
+            "childCatelogs": [],
+            "productNum": 47,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          }
+        ],
+        "productNum": 545,
+        "relationProductImage": null,
+        "level": 1,
+        "isLeaf": null
+      },
+      {
+        "catalogId": 10,
+        "parentId": 1,
+        "parentName": null,
+        "catalogName": null,
+        "catalogNameEn": "Connectors, Interconnects",
+        "childCatelogs": [
+          {
+            "catalogId": 167,
+            "parentId": 10,
+            "parentName": "Connectors, Interconnects",
+            "catalogName": null,
+            "catalogNameEn": "Modular Connectors",
+            "childCatelogs": [
+              {
+                "catalogId": 777,
+                "parentId": 167,
+                "parentName": "Modular Connectors",
+                "catalogName": null,
+                "catalogNameEn": "Modular/Ethernet Connector Jacks",
+                "childCatelogs": null,
+                "productNum": 31,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              }
+            ],
+            "productNum": 31,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          }
+        ],
+        "productNum": 31,
+        "relationProductImage": null,
+        "level": 1,
+        "isLeaf": null
+      },
+      {
+        "catalogId": 1362,
+        "parentId": 1,
+        "parentName": null,
+        "catalogName": null,
+        "catalogNameEn": "Finished Cable Assemblies",
+        "childCatelogs": [
+          {
+            "catalogId": 1367,
+            "parentId": 1362,
+            "parentName": "Finished Cable Assemblies",
+            "catalogName": null,
+            "catalogNameEn": "Jumper Wire & Pre-Crimped Lead Assemblies",
+            "childCatelogs": [],
+            "productNum": 1,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          }
+        ],
+        "productNum": 1,
+        "relationProductImage": null,
+        "level": 1,
+        "isLeaf": null
+      },
+      {
+        "catalogId": 30,
+        "parentId": 1,
+        "parentName": null,
+        "catalogName": null,
+        "catalogNameEn": "Passives",
+        "childCatelogs": [
+          {
+            "catalogId": 495,
+            "parentId": 30,
+            "parentName": "Passives",
+            "catalogName": null,
+            "catalogNameEn": "Capacitors",
+            "childCatelogs": [
+              {
+                "catalogId": 1140,
+                "parentId": 495,
+                "parentName": "Capacitors",
+                "catalogName": null,
+                "catalogNameEn": "Aluminum Electrolytic Capacitors",
+                "childCatelogs": null,
+                "productNum": 2,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 1141,
+                "parentId": 495,
+                "parentName": "Capacitors",
+                "catalogName": null,
+                "catalogNameEn": "Capacitor Networks, Arrays",
+                "childCatelogs": null,
+                "productNum": 185,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 1142,
+                "parentId": 495,
+                "parentName": "Capacitors",
+                "catalogName": null,
+                "catalogNameEn": "Ceramic Capacitors",
+                "childCatelogs": null,
+                "productNum": 8208,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              }
+            ],
+            "productNum": 8395,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          },
+          {
+            "catalogId": 497,
+            "parentId": 30,
+            "parentName": "Passives",
+            "catalogName": null,
+            "catalogNameEn": "Filters",
+            "childCatelogs": [
+              {
+                "catalogId": 1165,
+                "parentId": 497,
+                "parentName": "Filters",
+                "catalogName": null,
+                "catalogNameEn": "Common Mode Chokes",
+                "childCatelogs": null,
+                "productNum": 4,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 1169,
+                "parentId": 497,
+                "parentName": "Filters",
+                "catalogName": null,
+                "catalogNameEn": "Feed Through Capacitors",
+                "childCatelogs": null,
+                "productNum": 1,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 1170,
+                "parentId": 497,
+                "parentName": "Filters",
+                "catalogName": null,
+                "catalogNameEn": "Ferrite Beads and Chips",
+                "childCatelogs": null,
+                "productNum": 8,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 1176,
+                "parentId": 497,
+                "parentName": "Filters",
+                "catalogName": null,
+                "catalogNameEn": "RF Filters",
+                "childCatelogs": null,
+                "productNum": 15,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              }
+            ],
+            "productNum": 28,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          },
+          {
+            "catalogId": 498,
+            "parentId": 30,
+            "parentName": "Passives",
+            "catalogName": null,
+            "catalogNameEn": "Inductors, Coils, Chokes",
+            "childCatelogs": [
+              {
+                "catalogId": 1178,
+                "parentId": 498,
+                "parentName": "Inductors, Coils, Chokes",
+                "catalogName": null,
+                "catalogNameEn": "Adjustable Inductors",
+                "childCatelogs": null,
+                "productNum": 1,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 1181,
+                "parentId": 498,
+                "parentName": "Inductors, Coils, Chokes",
+                "catalogName": null,
+                "catalogNameEn": "Fixed Inductors",
+                "childCatelogs": null,
+                "productNum": 3,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              }
+            ],
+            "productNum": 4,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          },
+          {
+            "catalogId": 501,
+            "parentId": 30,
+            "parentName": "Passives",
+            "catalogName": null,
+            "catalogNameEn": "Resistors",
+            "childCatelogs": [
+              {
+                "catalogId": 1198,
+                "parentId": 501,
+                "parentName": "Resistors",
+                "catalogName": null,
+                "catalogNameEn": "Chassis Mount Resistors",
+                "childCatelogs": null,
+                "productNum": 2096,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 1199,
+                "parentId": 501,
+                "parentName": "Resistors",
+                "catalogName": null,
+                "catalogNameEn": "Chip Resistor - Surface Mount",
+                "childCatelogs": null,
+                "productNum": 116759,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 1336,
+                "parentId": 501,
+                "parentName": "Resistors",
+                "catalogName": null,
+                "catalogNameEn": "Current Sense Resistors",
+                "childCatelogs": null,
+                "productNum": 1,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 1200,
+                "parentId": 501,
+                "parentName": "Resistors",
+                "catalogName": null,
+                "catalogNameEn": "Resistor Networks, Arrays",
+                "childCatelogs": null,
+                "productNum": 6238,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 1203,
+                "parentId": 501,
+                "parentName": "Resistors",
+                "catalogName": null,
+                "catalogNameEn": "Through Hole Resistors",
+                "childCatelogs": null,
+                "productNum": 70285,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              }
+            ],
+            "productNum": 195379,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          }
+        ],
+        "productNum": 203806,
+        "relationProductImage": null,
+        "level": 1,
+        "isLeaf": null
+      },
+      {
+        "catalogId": 35,
+        "parentId": 1,
+        "parentName": null,
+        "catalogName": null,
+        "catalogNameEn": "RF and Wireless",
+        "childCatelogs": [
+          {
+            "catalogId": 539,
+            "parentId": 35,
+            "parentName": "RF and Wireless",
+            "catalogName": null,
+            "catalogNameEn": "Attenuators",
+            "childCatelogs": [],
+            "productNum": 15,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          },
+          {
+            "catalogId": 540,
+            "parentId": 35,
+            "parentName": "RF and Wireless",
+            "catalogName": null,
+            "catalogNameEn": "Balun",
+            "childCatelogs": [],
+            "productNum": 1,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          },
+          {
+            "catalogId": 543,
+            "parentId": 35,
+            "parentName": "RF and Wireless",
+            "catalogName": null,
+            "catalogNameEn": "RF Antennas",
+            "childCatelogs": [],
+            "productNum": 11,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          },
+          {
+            "catalogId": 547,
+            "parentId": 35,
+            "parentName": "RF and Wireless",
+            "catalogName": null,
+            "catalogNameEn": "RF Directional Coupler",
+            "childCatelogs": [],
+            "productNum": 1,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          },
+          {
+            "catalogId": 552,
+            "parentId": 35,
+            "parentName": "RF and Wireless",
+            "catalogName": null,
+            "catalogNameEn": "RF Multiplexers",
+            "childCatelogs": [],
+            "productNum": 9,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          }
+        ],
+        "productNum": 37,
+        "relationProductImage": null,
+        "level": 1,
+        "isLeaf": null
+      },
+      {
+        "catalogId": 37,
+        "parentId": 1,
+        "parentName": null,
+        "catalogName": null,
+        "catalogNameEn": "Sensors, Transducers",
+        "childCatelogs": [
+          {
+            "catalogId": 627,
+            "parentId": 37,
+            "parentName": "Sensors, Transducers",
+            "catalogName": null,
+            "catalogNameEn": "Temperature Sensors",
+            "childCatelogs": [
+              {
+                "catalogId": 1271,
+                "parentId": 627,
+                "parentName": "Temperature Sensors",
+                "catalogName": null,
+                "catalogNameEn": "Analog and Digital Output",
+                "childCatelogs": null,
+                "productNum": 3,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              },
+              {
+                "catalogId": 1274,
+                "parentId": 627,
+                "parentName": "Temperature Sensors",
+                "catalogName": null,
+                "catalogNameEn": "RTD (Resistance Temperature Detector)",
+                "childCatelogs": null,
+                "productNum": 114,
+                "relationProductImage": null,
+                "level": 3,
+                "isLeaf": null
+              }
+            ],
+            "productNum": 117,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          }
+        ],
+        "productNum": 117,
+        "relationProductImage": null,
+        "level": 1,
+        "isLeaf": null
+      },
+      {
+        "catalogId": 40,
+        "parentId": 1,
+        "parentName": null,
+        "catalogName": null,
+        "catalogNameEn": "Transformers",
+        "childCatelogs": [
+          {
+            "catalogId": 690,
+            "parentId": 40,
+            "parentName": "Transformers",
+            "catalogName": null,
+            "catalogNameEn": "Power Transformers",
+            "childCatelogs": [],
+            "productNum": 1,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          },
+          {
+            "catalogId": 691,
+            "parentId": 40,
+            "parentName": "Transformers",
+            "catalogName": null,
+            "catalogNameEn": "Pulse Transformers",
+            "childCatelogs": [],
+            "productNum": 3,
+            "relationProductImage": null,
+            "level": 2,
+            "isLeaf": null
+          }
+        ],
+        "productNum": 4,
+        "relationProductImage": null,
+        "level": 1,
+        "isLeaf": null
+      }
+    ],
+    "isAsianBrand": true
+  },
+  "ok": true
+}

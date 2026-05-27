@@ -1,0 +1,62 @@
+{
+  "code": 200,
+  "msg": null,
+  "result": [
+    {
+      "type": "Query",
+      "resultList": [
+        {
+          "key": "STM32",
+          "value": "STM32",
+          "highlight": "<em>STM32</em>"
+        },
+        {
+          "key": "STM32U",
+          "value": "STM32U",
+          "highlight": "<em>STM32</em>U"
+        },
+        {
+          "key": "STM32F",
+          "value": "STM32F",
+          "highlight": "<em>STM32</em>F"
+        },
+        {
+          "key": "STM32H7",
+          "value": "STM32H7",
+          "highlight": "<em>STM32</em>H7"
+        },
+        {
+          "key": "STM32C0",
+          "value": "STM32C0",
+          "highlight": "<em>STM32</em>C0"
+        },
+        {
+          "key": "STM32F1",
+          "value": "STM32F1",
+          "highlight": "<em>STM32</em>F1"
+        },
+        {
+          "key": "STM32L4",
+          "value": "STM32L4",
+          "highlight": "<em>STM32</em>L4"
+        },
+        {
+          "key": "STM32G0B",
+          "value": "STM32G0B",
+          "highlight": "<em>STM32</em>G0B"
+        },
+        {
+          "key": "STM32F407",
+          "value": "STM32F407",
+          "highlight": "<em>STM32</em>F407"
+        },
+        {
+          "key": "STM32F401",
+          "value": "STM32F401",
+          "highlight": "<em>STM32</em>F401"
+        }
+      ]
+    }
+  ],
+  "ok": true
+}
